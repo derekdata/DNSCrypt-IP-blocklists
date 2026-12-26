@@ -1,0 +1,4468 @@
+[
+  {
+    "role": "relay",
+    "name": "anon-cryptids-relay",
+    "ip": "75.119.144.0",
+    "port": 8443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cryptids-relay-ipv6",
+    "ip": "2a02:c207:3018:9101::1",
+    "port": 8443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-austria",
+    "ip": "94.198.41.235",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-austria6",
+    "ip": "2001:ac8:29:a1::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-barcelona",
+    "ip": "37.120.142.115",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-belgium",
+    "ip": "37.120.236.11",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-belgium6",
+    "ip": "2001:ac8:27:103::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-berlin",
+    "ip": "37.120.217.75",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-berlin6",
+    "ip": "2001:ac8:36:61::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-ch",
+    "ip": "190.211.255.227",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-czech",
+    "ip": "217.138.220.243",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-czech6",
+    "ip": "2001:ac8:33:77::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-dc",
+    "ip": "198.7.58.227",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-dc6",
+    "ip": "2604:9a00:2010:a0bb:6::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-de",
+    "ip": "146.70.82.3",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-de6",
+    "ip": "2a0d:5600:1d:9::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-dus",
+    "ip": "89.163.221.181",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-dus6",
+    "ip": "2001:4ba0:ffed:76::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-finland",
+    "ip": "83.143.242.43",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-finland6",
+    "ip": "2a0d:5600:142:11::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-fl",
+    "ip": "146.70.240.203",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-fl6",
+    "ip": "2a0d:5600:6:123::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-fr",
+    "ip": "163.172.34.56",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-ga",
+    "ip": "130.195.212.211",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-ga6",
+    "ip": "2a0d:5600:145:5::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-hungary",
+    "ip": "86.106.74.219",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-hungary6",
+    "ip": "2001:ac8:26:61::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-il",
+    "ip": "195.242.212.131",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-il6",
+    "ip": "2a0d:5600:144:1::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-la",
+    "ip": "195.206.104.203",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-la6",
+    "ip": "2a0d:5600:4f:5::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-london",
+    "ip": "78.129.248.67",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-manchester",
+    "ip": "195.12.48.171",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-manchester6",
+    "ip": "2001:ac8:8b:61::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-md",
+    "ip": "176.123.4.231",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-milan",
+    "ip": "217.138.219.219",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-milan6",
+    "ip": "2001:ac8:24:a1::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-montreal",
+    "ip": "176.113.74.19",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-montreal6",
+    "ip": "2a0d:5600:19:5::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-nl",
+    "ip": "185.107.80.84",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-nl6",
+    "ip": "2a00:1768:6001:8::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-norway",
+    "ip": "91.219.215.227",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-norway6",
+    "ip": "2001:ac8:38:94::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-nv",
+    "ip": "79.110.53.51",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-nv6",
+    "ip": "2a0d:5600:3:19::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-nyc",
+    "ip": "146.70.154.67",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-nyc6",
+    "ip": "2a0d:5600:24:54::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-ore",
+    "ip": "179.61.223.47",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-ore6",
+    "ip": "2605:6c80:5:d::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-poland",
+    "ip": "37.120.211.91",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-poland6",
+    "ip": "2a0d:5600:13:71::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-pt",
+    "ip": "91.205.230.224",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-ro",
+    "ip": "146.70.66.227",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-sea",
+    "ip": "64.120.5.251",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-sea6",
+    "ip": "2607:f5b2:1:a00b:b::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-serbia",
+    "ip": "37.120.193.219",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-serbia6",
+    "ip": "2001:ac8:7d:47::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-singapore",
+    "ip": "37.120.151.11",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-singapore6",
+    "ip": "2a0d:5600:1f:7::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-swe",
+    "ip": "128.127.104.108",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-sydney",
+    "ip": "37.120.234.251",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-tokyo",
+    "ip": "146.70.31.43",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-tokyo6",
+    "ip": "2001:ac8:40:df::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-tx",
+    "ip": "209.58.147.36",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-tx6",
+    "ip": "2606:9880:2100:a006:3::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-vancouver",
+    "ip": "196.240.79.163",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-cs-vancouver6",
+    "ip": "2a02:5740:24:45::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-dnswarden-swiss",
+    "ip": "188.244.117.114",
+    "port": 1443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-kama",
+    "ip": "137.74.223.234",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-saldns01-conoha-ipv4",
+    "ip": "163.44.124.204",
+    "port": 50443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-saldns02-conoha-ipv4",
+    "ip": "160.251.214.172",
+    "port": 50443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-saldns03-conoha-ipv4",
+    "ip": "160.251.168.25",
+    "port": 50443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-scaleway",
+    "ip": "212.47.228.136",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-scaleway-ams",
+    "ip": "51.15.122.250",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-scaleway-ams-ipv6",
+    "ip": "2001:bc8:1640:1ce2:dc00:ff:fe28:5b17",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-scaleway2",
+    "ip": "163.172.180.125",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-tiarap",
+    "ip": "174.138.29.175",
+    "port": 1443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-tidepeers",
+    "ip": "62.83.97.198",
+    "port": 4343,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "anon-tidepeers-ipv6",
+    "ip": "2a03:4000:15:1631:18c2:6eff:fe0b:432c",
+    "port": 4343,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-allendale-ipv4",
+    "ip": "23.129.180.195",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-allendale-ipv6",
+    "ip": "2602:f7a3:0:5200::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-allentown-ipv4",
+    "ip": "23.137.253.24",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-allentown-ipv6",
+    "ip": "2602:fc24:19:74b0:5285::12",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-amsterdam-ipv4",
+    "ip": "198.140.141.46",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-amsterdam-ipv6",
+    "ip": "2a03:94e3:222b::1032",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-amsterdam02-ipv4",
+    "ip": "45.86.162.110",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-amsterdam02-ipv6",
+    "ip": "2a07:efc0:1001:a5ce::b4b4",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-amsterdam03-ipv4",
+    "ip": "23.137.249.26",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-amsterdam03-ipv6",
+    "ip": "2602:fc24:12:9873::ab1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-ashburn-ipv4",
+    "ip": "77.247.127.107",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-ashburn-ipv6",
+    "ip": "2a0a:8dc0:a067::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-atlanta-ipv4",
+    "ip": "170.249.237.154",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-atlanta-ipv6",
+    "ip": "2600:4c00:80:8::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-auckland-ipv4",
+    "ip": "185.99.133.112",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-auckland-ipv6",
+    "ip": "2a06:1280:bee1:2::ee12:208",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-bratislava-ipv4",
+    "ip": "95.131.202.105",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-bratislava-ipv6",
+    "ip": "2a05:5502::5906:97f8:2d0e:1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-bremen-ipv4",
+    "ip": "89.106.78.106",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-bremen-ipv6",
+    "ip": "2a06:de04:10:1212::",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-bucharest-ipv4",
+    "ip": "185.93.221.167",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-bucharest-ipv6",
+    "ip": "2a0d:9ec2:0:f03d::c49e",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-calgary-ipv4",
+    "ip": "23.133.64.121",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-calgary-ipv6",
+    "ip": "2602:fed2:fe0:283::1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-capetown-ipv4",
+    "ip": "102.216.79.237",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-capetown-ipv6",
+    "ip": "2c0f:ef18:9fff:1:bff::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-capetown02-ipv4",
+    "ip": "160.119.233.245",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-capetown02-ipv6",
+    "ip": "2c0f:f030:1000:233::245",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-chicago-ipv4",
+    "ip": "45.41.204.204",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-chicago-ipv6",
+    "ip": "2602:fea7:e0c:e:bff:6:70:194c",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-chisinau-ipv4",
+    "ip": "176.123.10.105",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-chisinau-ipv6",
+    "ip": "2001:678:6d4:5080::3dea:109",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-copenhagen-ipv4",
+    "ip": "192.121.119.19",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-copenhagen-ipv6",
+    "ip": "2001:67c:bec:b:43a:1aff:feb1:eb5d",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-coventry-ipv4",
+    "ip": "45.155.37.165",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-coventry-ipv6",
+    "ip": "2a0d:d8c0:0:f043::6927",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-dallas-ipv4",
+    "ip": "23.230.253.98",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-dallas-ipv6",
+    "ip": "2602:fb94:1:39::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-denver-ipv4",
+    "ip": "216.120.201.105",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-denver-ipv6",
+    "ip": "2607:a680:6:f016::3a25",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-detroit-ipv4",
+    "ip": "66.187.7.140",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-detroit-ipv6",
+    "ip": "2606:65c0:40:4:5f3:54c4:8d10:9b98",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-dhaka-ipv4",
+    "ip": "103.174.51.71",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-dhaka-ipv6",
+    "ip": "2001:df1:8f40:51::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-dublin-ipv4",
+    "ip": "194.26.213.15",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-dublin-ipv6",
+    "ip": "2a09:cd46:f:429e::5",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-dusseldorf-ipv4",
+    "ip": "5.175.180.171",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-dusseldorf-ipv6",
+    "ip": "2a0f:6284:4300:101::12a5",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-dusseldorf02-ipv4",
+    "ip": "37.114.58.115",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-dusseldorf02-ipv6",
+    "ip": "2a06:de00:401:227::2",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-dusseldorf03-ipv4",
+    "ip": "118.91.184.89",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-dusseldorf03-ipv6",
+    "ip": "2a0d:d900:110::",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-ebenecity02-ipv4",
+    "ip": "196.46.50.93",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-ebenecity02-ipv6",
+    "ip": "2001:470:1f23:139::b:b",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-eygelshoven-ipv4",
+    "ip": "93.95.115.21",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-eygelshoven-ipv6",
+    "ip": "2a10:ca80::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-frankfurt02-ipv4",
+    "ip": "45.147.51.123",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-frankfurt02-ipv6",
+    "ip": "2a07:d884:100::344",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-fremont02-ipv4",
+    "ip": "167.88.48.18",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-fremont02-ipv6",
+    "ip": "2602:fed2:7198:7af1::1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-halifax-ipv4",
+    "ip": "23.191.80.43",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-halifax-ipv6",
+    "ip": "2602:fc1c:fa0:29::1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-hanoi-ipv4",
+    "ip": "103.199.16.93",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-hanoi-ipv6",
+    "ip": "2404:fbc0:0:11c8::a324",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-helsinki-ipv4",
+    "ip": "37.228.129.160",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-helsinki-ipv6",
+    "ip": "2a06:1700:1:3a::cba",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-hongkong-ipv4",
+    "ip": "96.9.228.27",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-hongkong-ipv6",
+    "ip": "2001:df1:801:a022::c4:a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-hongkong02-ipv4",
+    "ip": "216.250.97.148",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-hongkong02-ipv6",
+    "ip": "2406:ef80:1:2173::b5f",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-hongkong03-ipv4",
+    "ip": "45.123.188.129",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-hongkong03-ipv6",
+    "ip": "2406:4300:bae:6b08::1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-houston-ipv4",
+    "ip": "209.135.170.51",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-houston-ipv6",
+    "ip": "2602:f9f3:0:2::193",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-hudiksvall-ipv4",
+    "ip": "95.143.196.16",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-hudiksvall-ipv6",
+    "ip": "2a03:d780:0:196::3e84:56af",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-ikeja-ipv4",
+    "ip": "167.88.51.245",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-ikeja-ipv6",
+    "ip": "2a01:e281:ac01:fd0d::1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-indianapolis-ipv4",
+    "ip": "198.134.107.82",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-indianapolis-ipv6",
+    "ip": "2605:fa80:1:17::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-islamabad-ipv4",
+    "ip": "103.99.133.110",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-islamabad-ipv6",
+    "ip": "2001:df2:d40:29::2",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-istanbul-ipv4",
+    "ip": "193.228.1.199",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-istanbul-ipv6",
+    "ip": "2a12:e342:300::daca:63ea",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-jacksonville-ipv4",
+    "ip": "104.225.129.106",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-jacksonville-ipv6",
+    "ip": "2607:a680:4:f003::ec32",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-johannesburg-ipv4",
+    "ip": "169.239.128.124",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-johannesburg-ipv6",
+    "ip": "2c0f:f530::d00:188",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-johannesburg02-ipv4",
+    "ip": "160.119.234.156",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-johannesburg02-ipv6",
+    "ip": "2c0f:f030:6080:1::156",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-johor-ipv4",
+    "ip": "45.249.91.150",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-johor-ipv6",
+    "ip": "2001:df4:1840:9f::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-kansascity-ipv4",
+    "ip": "23.150.40.121",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-kansascity-ipv6",
+    "ip": "2602:2b7:d01:c295::b:18",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-kyiv02-ipv4",
+    "ip": "185.126.255.30",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-lasvegas-ipv4",
+    "ip": "66.187.4.39",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-lasvegas-ipv6",
+    "ip": "2606:65c0:10:20e:1621:d963:131c:bd4c",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-libertylake-ipv4",
+    "ip": "23.184.48.19",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-libertylake-ipv6",
+    "ip": "2602:fc24:20:48::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-lisbon-ipv4",
+    "ip": "143.20.12.32",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-lisbon-ipv6",
+    "ip": "2a0f:c442:8000::32",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-lisbon02-ipv4",
+    "ip": "91.209.16.98",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-lisbon02-ipv6",
+    "ip": "2a0f:c444::98",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-london-ipv4",
+    "ip": "45.67.84.132",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-london-ipv6",
+    "ip": "2401:8360:a2:4::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-losangeles-ipv4",
+    "ip": "104.156.154.11",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-losangeles-ipv6",
+    "ip": "2602:f7f8:7:d::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-losangeles02-ipv4",
+    "ip": "104.200.67.194",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-losangeles02-ipv6",
+    "ip": "2602:ff75:7:b79::b4b4",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-madrid-ipv4",
+    "ip": "5.134.118.198",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-madrid-ipv6",
+    "ip": "2a03:c7c0:52:2641:180::13",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-manchester-ipv4",
+    "ip": "216.245.140.20",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-manchester-ipv6",
+    "ip": "2a0a:8dc0:6058::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-marseille-ipv4",
+    "ip": "45.140.164.127",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-marseille-ipv6",
+    "ip": "2a06:e881:7000::b853:495",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-melbourne-ipv4",
+    "ip": "103.108.228.15",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-melbourne-ipv6",
+    "ip": "2402:7340:8000::5",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-miami-ipv4",
+    "ip": "169.128.191.202",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-miami-ipv6",
+    "ip": "2602:f7f8:b:401::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-molln-ipv4",
+    "ip": "91.108.80.159",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-molln-ipv6",
+    "ip": "2a05:901:6:1048::",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-montreal-ipv4",
+    "ip": "147.189.136.183",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-montreal-ipv6",
+    "ip": "2606:6680:45:1::f78c:9b0",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-moscow-ipv4",
+    "ip": "93.183.106.222",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-moscow-ipv6",
+    "ip": "2a03:e340:3:3::1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-mumbai02-ipv4",
+    "ip": "157.20.27.79",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-mumbai02-ipv6",
+    "ip": "2602:fa08:5::75",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-munich-ipv4",
+    "ip": "194.39.205.10",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-munich-ipv6",
+    "ip": "2a0c:8fc0:1749:66:18::16",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-newcastle-ipv4",
+    "ip": "82.22.20.34",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-newcastle-ipv6",
+    "ip": "2a03:5840:123:8::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-newyork-ipv4",
+    "ip": "199.119.137.74",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-newyork-ipv6",
+    "ip": "2602:f7f8:2:c::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-nuremberg-ipv4",
+    "ip": "202.61.236.67",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-nuremberg-ipv6",
+    "ip": "2a03:4000:5c:51:24b9:51ff:fe80:f3a7",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-ogden-ipv4",
+    "ip": "107.182.173.83",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-ogden-ipv6",
+    "ip": "2607:f2d8:401b:1045::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-oradea-ipv4",
+    "ip": "185.207.125.100",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-oradea-ipv6",
+    "ip": "2a0d:8144:0:f6:2915:af:0:18",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-ottoville-ipv4",
+    "ip": "104.234.231.239",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-ottoville-ipv6",
+    "ip": "2602:f953:6:25::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-paris-ipv4",
+    "ip": "89.117.2.17",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-paris-ipv6",
+    "ip": "2402:d0c0:22:6cd0:4:4:4:5b81",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-phoenix-ipv4",
+    "ip": "173.249.205.198",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-phoenix-ipv6",
+    "ip": "2607:9000:700:1030::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-portland-ipv4",
+    "ip": "103.124.106.233",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-portland-ipv6",
+    "ip": "2402:d0c0:16:a1e6:0:b893:bf7:dd",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-prague-ipv4",
+    "ip": "195.123.245.19",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-prague-ipv6",
+    "ip": "2a05:9403::999",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-redditch-ipv4",
+    "ip": "45.67.85.219",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-redditch-ipv6",
+    "ip": "2401:8360:a3:e::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-saltlakecity-ipv4",
+    "ip": "103.114.162.65",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-saltlakecity-ipv6",
+    "ip": "2402:d0c0:18:c8ff:0:b893:bf7:dd",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-sandefjord-ipv4",
+    "ip": "194.32.107.48",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-sandefjord-ipv6",
+    "ip": "2a03:94e0:271f::5b1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-saopaulo-ipv6",
+    "ip": "2a0c:9a40:8f40:0:207:180:3:189",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-seattle-ipv4",
+    "ip": "209.182.225.103",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-seattle-ipv6",
+    "ip": "2607:a680:9:f005::86e7",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-seoul02-ipv4",
+    "ip": "151.245.106.181",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-seoul02-ipv6",
+    "ip": "2406:ef80:5:48a9::1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-singapore-ipv4",
+    "ip": "157.20.105.115",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-singapore-ipv6",
+    "ip": "2606:fc40:4003:f::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-singapore02-ipv4",
+    "ip": "103.179.44.73",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-singapore02-ipv6",
+    "ip": "2401:4520:1122::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-sofia-ipv4",
+    "ip": "79.124.7.43",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-sofia-ipv6",
+    "ip": "2a01:8740:1:863::3b8c",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-stockholm02-ipv4",
+    "ip": "185.231.100.106",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-stockholm02-ipv6",
+    "ip": "2a0c:5700:3133:650:96d5:99ff:fe8b:74f4",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-sydney02-ipv4",
+    "ip": "195.114.14.74",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-sydney02-ipv6",
+    "ip": "2402:7340:5000:6200::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-taipeh-ipv4",
+    "ip": "103.131.189.191",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-taipeh-ipv6",
+    "ip": "2403:cfc0:1004::b5b:47ff",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-tallinn-ipv4",
+    "ip": "185.194.53.22",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-tallinn-ipv6",
+    "ip": "2a04:6f00:4::17a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-tampa-ipv4",
+    "ip": "165.140.117.248",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-tampa-ipv6",
+    "ip": "2602:fcc0:2222:9d2e::53",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-timisoara-ipv4",
+    "ip": "45.134.48.25",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-timisoara-ipv6",
+    "ip": "2a0c:9f00:2:d928:6f0a:b4e2::",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-tirana-ipv4",
+    "ip": "185.75.243.80",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-tirana-ipv6",
+    "ip": "2a13:9403::7a6a:5306:1e35:1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-tokyo-ipv4",
+    "ip": "45.67.86.123",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-tokyo-ipv6",
+    "ip": "2606:fc40:4002:d::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-tokyo02-ipv4",
+    "ip": "103.179.45.6",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-tokyo02-ipv6",
+    "ip": "2401:4520:301e::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-toronto-ipv4",
+    "ip": "172.93.167.214",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-toronto-ipv6",
+    "ip": "2606:6080:2001:1099::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-toronto02-ipv4",
+    "ip": "103.144.177.57",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-toronto02-ipv6",
+    "ip": "2602:fed2:fa0:4a::1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-tuusula-ipv4",
+    "ip": "65.21.252.201",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-tuusula-ipv6",
+    "ip": "2a01:4f9:c011:b84e::1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-valdivia-ipv4",
+    "ip": "216.73.159.26",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-valdivia-ipv6",
+    "ip": "2a06:a006:d1d1::116",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-vancouver-ipv4",
+    "ip": "23.154.81.92",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-vancouver-ipv6",
+    "ip": "2602:fed2:fb0:6d::1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-vientiane-ipv4",
+    "ip": "103.228.101.178",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-vientiane-ipv6",
+    "ip": "2400:81c0:dc01:85::2",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-vilnius-ipv4",
+    "ip": "162.254.86.13",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-vilnius-ipv6",
+    "ip": "2a13:9401:0:1::3d58:1",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-warsaw-ipv4",
+    "ip": "195.3.221.162",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-warsaw-ipv6",
+    "ip": "2a03:cfc0:8000:26::c303:dda2",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-zurich-ipv4",
+    "ip": "94.26.35.57",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "relay",
+    "name": "dnscry.pt-anon-zurich-ipv6",
+    "ip": "2a02:29b8:8001:4::a",
+    "port": 443,
+    "provider": null
+  },
+  {
+    "role": "resolver",
+    "name": "adguard-dns",
+    "ip": "94.140.14.14",
+    "port": 5443,
+    "provider": "2.dnscrypt.default.ns1.adguard.com"
+  },
+  {
+    "role": "resolver",
+    "name": "adguard-dns",
+    "ip": "94.140.15.15",
+    "port": 5443,
+    "provider": "2.dnscrypt.default.ns1.adguard.com"
+  },
+  {
+    "role": "resolver",
+    "name": "adguard-dns-family",
+    "ip": "94.140.14.15",
+    "port": 5443,
+    "provider": "2.dnscrypt.family.ns1.adguard.com"
+  },
+  {
+    "role": "resolver",
+    "name": "adguard-dns-family",
+    "ip": "94.140.15.16",
+    "port": 5443,
+    "provider": "2.dnscrypt.family.ns1.adguard.com"
+  },
+  {
+    "role": "resolver",
+    "name": "adguard-dns-family-ipv6",
+    "ip": "2a10:50c0::bad1:ff",
+    "port": 5443,
+    "provider": "2.dnscrypt.family.ns1.adguard.com"
+  },
+  {
+    "role": "resolver",
+    "name": "adguard-dns-family-ipv6",
+    "ip": "2a10:50c0::bad2:ff",
+    "port": 5443,
+    "provider": "2.dnscrypt.family.ns1.adguard.com"
+  },
+  {
+    "role": "resolver",
+    "name": "adguard-dns-ipv6",
+    "ip": "2a10:50c0::ad1:ff",
+    "port": 5443,
+    "provider": "2.dnscrypt.default.ns1.adguard.com"
+  },
+  {
+    "role": "resolver",
+    "name": "adguard-dns-ipv6",
+    "ip": "2a10:50c0::ad2:ff",
+    "port": 5443,
+    "provider": "2.dnscrypt.default.ns1.adguard.com"
+  },
+  {
+    "role": "resolver",
+    "name": "adguard-dns-unfiltered",
+    "ip": "94.140.14.140",
+    "port": 5443,
+    "provider": "2.dnscrypt.unfiltered.ns1.adguard.com"
+  },
+  {
+    "role": "resolver",
+    "name": "adguard-dns-unfiltered",
+    "ip": "94.140.14.141",
+    "port": 5443,
+    "provider": "2.dnscrypt.unfiltered.ns1.adguard.com"
+  },
+  {
+    "role": "resolver",
+    "name": "adguard-dns-unfiltered-ipv6",
+    "ip": "2a10:50c0::1:ff",
+    "port": 5443,
+    "provider": "2.dnscrypt.unfiltered.ns1.adguard.com"
+  },
+  {
+    "role": "resolver",
+    "name": "adguard-dns-unfiltered-ipv6",
+    "ip": "2a10:50c0::2:ff",
+    "port": 5443,
+    "provider": "2.dnscrypt.unfiltered.ns1.adguard.com"
+  },
+  {
+    "role": "resolver",
+    "name": "cisco",
+    "ip": "208.67.220.220",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.opendns.com"
+  },
+  {
+    "role": "resolver",
+    "name": "cisco-familyshield",
+    "ip": "208.67.220.123",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.opendns.com"
+  },
+  {
+    "role": "resolver",
+    "name": "cisco-familyshield-ipv6",
+    "ip": "2620:119:35::35",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.opendns.com"
+  },
+  {
+    "role": "resolver",
+    "name": "cisco-ipv6",
+    "ip": "2620:0:ccc::2",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.opendns.com"
+  },
+  {
+    "role": "resolver",
+    "name": "cisco-sandbox",
+    "ip": "146.112.41.4",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.opendns.com"
+  },
+  {
+    "role": "resolver",
+    "name": "cleanbrowsing-adult",
+    "ip": "185.228.168.10",
+    "port": 8443,
+    "provider": "cleanbrowsing.org"
+  },
+  {
+    "role": "resolver",
+    "name": "cleanbrowsing-adult-ipv6",
+    "ip": "2a0d:2a00:1::1",
+    "port": 8443,
+    "provider": "cleanbrowsing.org"
+  },
+  {
+    "role": "resolver",
+    "name": "cleanbrowsing-adult-ipv6",
+    "ip": "2a0d:2a00:2::1",
+    "port": 8443,
+    "provider": "cleanbrowsing.org"
+  },
+  {
+    "role": "resolver",
+    "name": "cleanbrowsing-family",
+    "ip": "185.228.168.168",
+    "port": 8443,
+    "provider": "cleanbrowsing.org"
+  },
+  {
+    "role": "resolver",
+    "name": "cleanbrowsing-family-ipv6",
+    "ip": "2a0d:2a00:1::",
+    "port": 8443,
+    "provider": "cleanbrowsing.org"
+  },
+  {
+    "role": "resolver",
+    "name": "cleanbrowsing-family-ipv6",
+    "ip": "2a0d:2a00:2::",
+    "port": 8443,
+    "provider": "cleanbrowsing.org"
+  },
+  {
+    "role": "resolver",
+    "name": "cleanbrowsing-security",
+    "ip": "185.228.168.9",
+    "port": 8443,
+    "provider": "cleanbrowsing.org"
+  },
+  {
+    "role": "resolver",
+    "name": "cleanbrowsing-security-ipv6",
+    "ip": "2a0d:2a00:1::2",
+    "port": 8443,
+    "provider": "cleanbrowsing.org"
+  },
+  {
+    "role": "resolver",
+    "name": "cleanbrowsing-security-ipv6",
+    "ip": "2a0d:2a00:2::2",
+    "port": 8443,
+    "provider": "cleanbrowsing.org"
+  },
+  {
+    "role": "resolver",
+    "name": "comodo-02",
+    "ip": "8.20.247.2",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.shield-2.dnsbycomodo.com"
+  },
+  {
+    "role": "resolver",
+    "name": "comodo-02",
+    "ip": "8.20.247.20",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.shield-2.dnsbycomodo.com"
+  },
+  {
+    "role": "resolver",
+    "name": "comodo-02",
+    "ip": "8.26.56.26",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.shield-2.dnsbycomodo.com"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-austria",
+    "ip": "94.198.41.235",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-austria6",
+    "ip": "2001:ac8:29:a1::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-barcelona",
+    "ip": "37.120.142.115",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-barcelona6",
+    "ip": "2001:ac8:35:17::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-belgium",
+    "ip": "37.120.236.11",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-belgium6",
+    "ip": "2001:ac8:27:103::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-berlin",
+    "ip": "37.120.217.75",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-berlin6",
+    "ip": "2001:ac8:36:61::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-ch",
+    "ip": "190.211.255.227",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-ch6",
+    "ip": "2a02:29b8:dc01:2220::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-czech",
+    "ip": "217.138.220.243",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-czech6",
+    "ip": "2001:ac8:33:77::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-dc",
+    "ip": "198.7.58.227",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-dc6",
+    "ip": "2604:9a00:2010:a0bb:6::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-de",
+    "ip": "146.70.82.3",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-de6",
+    "ip": "2a0d:5600:1d:9::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-dus",
+    "ip": "89.163.221.181",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-dus6",
+    "ip": "2001:4ba0:ffed:76::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-finland",
+    "ip": "83.143.242.43",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-finland6",
+    "ip": "2a0d:5600:142:11::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-fl",
+    "ip": "146.70.240.203",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-fl6",
+    "ip": "2a0d:5600:6:123::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-fr",
+    "ip": "163.172.34.56",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-fr6",
+    "ip": "2001:bc8:32d7:200c::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-ga",
+    "ip": "130.195.212.211",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-ga6",
+    "ip": "2a0d:5600:145:5::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-hungary",
+    "ip": "86.106.74.219",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-hungary6",
+    "ip": "2001:ac8:26:61::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-il",
+    "ip": "195.242.212.131",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-il6",
+    "ip": "2a0d:5600:144:1::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-la",
+    "ip": "195.206.104.203",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-la6",
+    "ip": "2a0d:5600:4f:5::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-london",
+    "ip": "78.129.248.67",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-manchester",
+    "ip": "195.12.48.171",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-manchester6",
+    "ip": "2001:ac8:8b:61::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-md",
+    "ip": "176.123.4.231",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-md6",
+    "ip": "2001:678:6d4:5023::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-milan",
+    "ip": "217.138.219.219",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-milan6",
+    "ip": "2001:ac8:24:a1::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-montreal",
+    "ip": "176.113.74.19",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-montreal6",
+    "ip": "2a0d:5600:19:5::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-nl",
+    "ip": "185.107.80.84",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-nl6",
+    "ip": "2a00:1768:6001:8::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-norway",
+    "ip": "91.219.215.227",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-norway6",
+    "ip": "2001:ac8:38:94::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-nv",
+    "ip": "79.110.53.51",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-nv6",
+    "ip": "2a0d:5600:3:19::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-nyc",
+    "ip": "146.70.154.67",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-nyc6",
+    "ip": "2a0d:5600:24:54::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-ore",
+    "ip": "179.61.223.47",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-ore6",
+    "ip": "2605:6c80:5:d::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-poland",
+    "ip": "37.120.211.91",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-poland6",
+    "ip": "2a0d:5600:13:71::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-pt",
+    "ip": "91.205.230.224",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-pt6",
+    "ip": "2a06:3040::ec4:53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-ro",
+    "ip": "146.70.66.227",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-sea",
+    "ip": "64.120.5.251",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-sea6",
+    "ip": "2607:f5b2:1:a00b:b::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-serbia",
+    "ip": "37.120.193.219",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-serbia6",
+    "ip": "2001:ac8:7d:47::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-singapore",
+    "ip": "37.120.151.11",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-singapore6",
+    "ip": "2a0d:5600:1f:7::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-swe",
+    "ip": "128.127.104.108",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-swe6",
+    "ip": "2a00:7142:1:1::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-sydney",
+    "ip": "37.120.234.251",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-sydney6",
+    "ip": "2001:ac8:84:4d::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-tokyo",
+    "ip": "146.70.31.43",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-tokyo6",
+    "ip": "2001:ac8:40:df::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-tx",
+    "ip": "209.58.147.36",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-tx6",
+    "ip": "2606:9880:2100:a006:3::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-vancouver",
+    "ip": "196.240.79.163",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "cs-vancouver6",
+    "ip": "2a02:5740:24:45::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.cryptostorm.is"
+  },
+  {
+    "role": "resolver",
+    "name": "dct-de",
+    "ip": "194.164.194.216",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dct-de"
+  },
+  {
+    "role": "resolver",
+    "name": "dct-de2",
+    "ip": "82.165.61.52",
+    "port": 5353,
+    "provider": "2.dnscrypt-cert.dct-de2"
+  },
+  {
+    "role": "resolver",
+    "name": "dct-fr",
+    "ip": "45.147.98.223",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dct-fr"
+  },
+  {
+    "role": "resolver",
+    "name": "deffer-dns.au",
+    "ip": "52.65.235.129",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.deffer-dns.au"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-allendale-ipv4",
+    "ip": "23.129.180.195",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-allendale-ipv6",
+    "ip": "2602:f7a3:0:5200::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-allentown-ipv4",
+    "ip": "23.137.253.24",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-allentown-ipv6",
+    "ip": "2602:fc24:19:74b0:5285::12",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-amsterdam-ipv4",
+    "ip": "198.140.141.46",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-amsterdam-ipv6",
+    "ip": "2a03:94e3:222b::1032",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-amsterdam02-ipv4",
+    "ip": "45.86.162.110",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-amsterdam02-ipv6",
+    "ip": "2a07:efc0:1001:a5ce::b4b4",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-amsterdam03-ipv4",
+    "ip": "23.137.249.26",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-amsterdam03-ipv6",
+    "ip": "2602:fc24:12:9873::ab1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-ashburn-ipv4",
+    "ip": "77.247.127.107",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-ashburn-ipv6",
+    "ip": "2a0a:8dc0:a067::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-atlanta-ipv4",
+    "ip": "170.249.237.154",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-atlanta-ipv6",
+    "ip": "2600:4c00:80:8::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-auckland-ipv4",
+    "ip": "185.99.133.112",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-auckland-ipv6",
+    "ip": "2a06:1280:bee1:2::ee12:208",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-bratislava-ipv4",
+    "ip": "95.131.202.105",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-bratislava-ipv6",
+    "ip": "2a05:5502::5906:97f8:2d0e:1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-bremen-ipv4",
+    "ip": "89.106.78.106",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-bremen-ipv6",
+    "ip": "2a06:de04:10:1212::",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-bucharest-ipv4",
+    "ip": "185.93.221.167",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-bucharest-ipv6",
+    "ip": "2a0d:9ec2:0:f03d::c49e",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-calgary-ipv4",
+    "ip": "23.133.64.121",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-calgary-ipv6",
+    "ip": "2602:fed2:fe0:283::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-capetown-ipv4",
+    "ip": "102.216.79.237",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-capetown-ipv6",
+    "ip": "2c0f:ef18:9fff:1:bff::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-capetown02-ipv4",
+    "ip": "160.119.233.245",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-capetown02-ipv6",
+    "ip": "2c0f:f030:1000:233::245",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-chicago-ipv4",
+    "ip": "45.41.204.204",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-chicago-ipv6",
+    "ip": "2602:fea7:e0c:e:bff:6:70:194c",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-chisinau-ipv4",
+    "ip": "176.123.10.105",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-chisinau-ipv6",
+    "ip": "2001:678:6d4:5080::3dea:109",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-copenhagen-ipv4",
+    "ip": "192.121.119.19",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-copenhagen-ipv6",
+    "ip": "2001:67c:bec:b:43a:1aff:feb1:eb5d",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-coventry-ipv4",
+    "ip": "45.155.37.165",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-coventry-ipv6",
+    "ip": "2a0d:d8c0:0:f043::6927",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-dallas-ipv4",
+    "ip": "23.230.253.98",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-dallas-ipv6",
+    "ip": "2602:fb94:1:39::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-denver-ipv4",
+    "ip": "216.120.201.105",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-denver-ipv6",
+    "ip": "2607:a680:6:f016::3a25",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-detroit-ipv4",
+    "ip": "66.187.7.140",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-detroit-ipv6",
+    "ip": "2606:65c0:40:4:5f3:54c4:8d10:9b98",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-dhaka-ipv4",
+    "ip": "103.174.51.71",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-dhaka-ipv6",
+    "ip": "2001:df1:8f40:51::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-dublin-ipv4",
+    "ip": "194.26.213.15",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-dublin-ipv6",
+    "ip": "2a09:cd46:f:429e::5",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-dusseldorf-ipv4",
+    "ip": "5.175.180.171",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-dusseldorf-ipv6",
+    "ip": "2a0f:6284:4300:101::12a5",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-dusseldorf02-ipv4",
+    "ip": "37.114.58.115",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-dusseldorf02-ipv6",
+    "ip": "2a06:de00:401:227::2",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-dusseldorf03-ipv4",
+    "ip": "118.91.184.89",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-dusseldorf03-ipv6",
+    "ip": "2a0d:d900:110::",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-ebenecity02-ipv4",
+    "ip": "196.46.50.93",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-ebenecity02-ipv6",
+    "ip": "2001:470:1f23:139::b:b",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-eygelshoven-ipv4",
+    "ip": "93.95.115.21",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-eygelshoven-ipv6",
+    "ip": "2a10:ca80::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-frankfurt-ipv4",
+    "ip": "45.82.120.61",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-frankfurt-ipv6",
+    "ip": "2a0e:6a80:3:669::",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-frankfurt02-ipv4",
+    "ip": "45.147.51.123",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-frankfurt02-ipv6",
+    "ip": "2a07:d884:100::344",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-fremont02-ipv4",
+    "ip": "167.88.48.18",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-fremont02-ipv6",
+    "ip": "2602:fed2:7198:7af1::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-grandrapids-ipv4",
+    "ip": "185.165.44.164",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-grandrapids-ipv6",
+    "ip": "2602:f964:1:24::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-halifax-ipv4",
+    "ip": "23.191.80.43",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-halifax-ipv6",
+    "ip": "2602:fc1c:fa0:29::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-hanoi-ipv4",
+    "ip": "103.199.16.93",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-hanoi-ipv6",
+    "ip": "2404:fbc0:0:11c8::a324",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-helsinki-ipv4",
+    "ip": "37.228.129.160",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-helsinki-ipv6",
+    "ip": "2a06:1700:1:3a::cba",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-hochiminhcity-ipv6",
+    "ip": "2400:d760:0:343::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-hongkong-ipv4",
+    "ip": "96.9.228.27",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-hongkong-ipv6",
+    "ip": "2001:df1:801:a022::c4:a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-hongkong02-ipv4",
+    "ip": "216.250.97.148",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-hongkong02-ipv6",
+    "ip": "2406:ef80:1:2173::b5f",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-hongkong03-ipv4",
+    "ip": "45.123.188.129",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-hongkong03-ipv6",
+    "ip": "2406:4300:bae:6b08::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-houston-ipv4",
+    "ip": "209.135.170.51",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-houston-ipv6",
+    "ip": "2602:f9f3:0:2::193",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-hudiksvall-ipv4",
+    "ip": "95.143.196.16",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-hudiksvall-ipv6",
+    "ip": "2a03:d780:0:196::3e84:56af",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-ikeja-ipv4",
+    "ip": "167.88.51.245",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-ikeja-ipv6",
+    "ip": "2a01:e281:ac01:fd0d::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-indianapolis-ipv4",
+    "ip": "198.134.107.82",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-indianapolis-ipv6",
+    "ip": "2605:fa80:1:17::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-istanbul-ipv4",
+    "ip": "193.228.1.199",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-istanbul-ipv6",
+    "ip": "2a12:e342:300::daca:63ea",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-jacksonville-ipv4",
+    "ip": "104.225.129.106",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-jacksonville-ipv6",
+    "ip": "2607:a680:4:f003::ec32",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-johannesburg-ipv4",
+    "ip": "169.239.128.124",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-johannesburg-ipv6",
+    "ip": "2c0f:f530::d00:188",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-johannesburg02-ipv4",
+    "ip": "160.119.234.156",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-johannesburg02-ipv6",
+    "ip": "2c0f:f030:6080:1::156",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-johor-ipv4",
+    "ip": "45.249.91.150",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-johor-ipv6",
+    "ip": "2001:df4:1840:9f::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-kansascity-ipv4",
+    "ip": "23.150.40.121",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-kansascity-ipv6",
+    "ip": "2602:2b7:d01:c295::b:18",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-kyiv02-ipv4",
+    "ip": "185.126.255.30",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-lasvegas-ipv4",
+    "ip": "66.187.4.39",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-lasvegas-ipv6",
+    "ip": "2606:65c0:10:20e:1621:d963:131c:bd4c",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-libertylake-ipv4",
+    "ip": "23.184.48.19",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-libertylake-ipv6",
+    "ip": "2602:fc24:20:48::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-lisbon-ipv4",
+    "ip": "143.20.12.32",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-lisbon-ipv6",
+    "ip": "2a0f:c442:8000::32",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-lisbon02-ipv4",
+    "ip": "91.209.16.98",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-lisbon02-ipv6",
+    "ip": "2a0f:c444::98",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-london-ipv4",
+    "ip": "45.67.84.132",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-london-ipv6",
+    "ip": "2401:8360:a2:4::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-losangeles-ipv4",
+    "ip": "104.156.154.11",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-losangeles-ipv6",
+    "ip": "2602:f7f8:7:d::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-losangeles02-ipv4",
+    "ip": "104.200.67.194",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-losangeles02-ipv6",
+    "ip": "2602:ff75:7:b79::b4b4",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-madrid-ipv4",
+    "ip": "5.134.118.198",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-madrid-ipv6",
+    "ip": "2a03:c7c0:52:2641:180::13",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-manchester-ipv4",
+    "ip": "216.245.140.20",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-manchester-ipv6",
+    "ip": "2a0a:8dc0:6058::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-marseille-ipv4",
+    "ip": "45.140.164.127",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-marseille-ipv6",
+    "ip": "2a06:e881:7000::b853:495",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-melbourne-ipv4",
+    "ip": "103.108.228.15",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-melbourne-ipv6",
+    "ip": "2402:7340:8000::5",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-miami-ipv4",
+    "ip": "169.128.191.202",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-miami-ipv6",
+    "ip": "2602:f7f8:b:401::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-molln-ipv4",
+    "ip": "91.108.80.159",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-molln-ipv6",
+    "ip": "2a05:901:6:1048::",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-montreal-ipv4",
+    "ip": "147.189.136.183",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-montreal-ipv6",
+    "ip": "2606:6680:45:1::f78c:9b0",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-moscow-ipv4",
+    "ip": "93.183.106.222",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-moscow-ipv6",
+    "ip": "2a03:e340:3:3::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-mumbai02-ipv4",
+    "ip": "157.20.27.79",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-mumbai02-ipv6",
+    "ip": "2602:fa08:5::75",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-munich-ipv4",
+    "ip": "194.39.205.10",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-munich-ipv6",
+    "ip": "2a0c:8fc0:1749:66:18::16",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-newcastle-ipv4",
+    "ip": "82.22.20.34",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-newcastle-ipv6",
+    "ip": "2a03:5840:123:8::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-newyork-ipv4",
+    "ip": "199.119.137.74",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-newyork-ipv6",
+    "ip": "2602:f7f8:2:c::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-nuremberg-ipv4",
+    "ip": "202.61.236.67",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-nuremberg-ipv6",
+    "ip": "2a03:4000:5c:51:24b9:51ff:fe80:f3a7",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-ogden-ipv4",
+    "ip": "107.182.173.83",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-ogden-ipv6",
+    "ip": "2607:f2d8:401b:1045::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-oradea-ipv4",
+    "ip": "185.207.125.100",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-oradea-ipv6",
+    "ip": "2a0d:8144:0:f6:2915:af:0:18",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-ottoville-ipv4",
+    "ip": "104.234.231.239",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-ottoville-ipv6",
+    "ip": "2602:f953:6:25::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-paris-ipv4",
+    "ip": "89.117.2.17",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-paris-ipv6",
+    "ip": "2402:d0c0:22:6cd0:4:4:4:5b81",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-phoenix-ipv4",
+    "ip": "173.249.205.198",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-phoenix-ipv6",
+    "ip": "2607:9000:700:1030::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-portland-ipv4",
+    "ip": "103.124.106.233",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-portland-ipv6",
+    "ip": "2402:d0c0:16:a1e6:0:b893:bf7:dd",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-prague-ipv4",
+    "ip": "195.123.245.19",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-prague-ipv6",
+    "ip": "2a05:9403::999",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-redditch-ipv4",
+    "ip": "45.67.85.219",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-redditch-ipv6",
+    "ip": "2401:8360:a3:e::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-saltlakecity-ipv4",
+    "ip": "103.114.162.65",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-saltlakecity-ipv6",
+    "ip": "2402:d0c0:18:c8ff:0:b893:bf7:dd",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-sandefjord-ipv4",
+    "ip": "194.32.107.48",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-sandefjord-ipv6",
+    "ip": "2a03:94e0:271f::5b1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-saopaulo-ipv4",
+    "ip": "207.180.3.189",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-saopaulo-ipv6",
+    "ip": "2a0c:9a40:8f40:0:207:180:3:189",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-seattle-ipv4",
+    "ip": "209.182.225.103",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-seattle-ipv6",
+    "ip": "2607:a680:9:f005::86e7",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-seoul02-ipv4",
+    "ip": "151.245.106.181",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-seoul02-ipv6",
+    "ip": "2406:ef80:5:48a9::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-singapore-ipv4",
+    "ip": "157.20.105.115",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-singapore-ipv6",
+    "ip": "2606:fc40:4003:f::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-singapore02-ipv4",
+    "ip": "103.179.44.73",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-singapore02-ipv6",
+    "ip": "2401:4520:1122::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-sofia-ipv4",
+    "ip": "79.124.7.43",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-sofia-ipv6",
+    "ip": "2a01:8740:1:863::3b8c",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-stockholm-ipv4",
+    "ip": "195.72.60.66",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-stockholm-ipv6",
+    "ip": "2a07:e043:1:5d::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-stockholm02-ipv4",
+    "ip": "185.231.100.106",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-stockholm02-ipv6",
+    "ip": "2a0c:5700:3133:650:96d5:99ff:fe8b:74f4",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-sydney02-ipv4",
+    "ip": "195.114.14.74",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-sydney02-ipv6",
+    "ip": "2402:7340:5000:6200::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-taipeh-ipv4",
+    "ip": "103.131.189.191",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-taipeh-ipv6",
+    "ip": "2403:cfc0:1004::b5b:47ff",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-tallinn-ipv4",
+    "ip": "185.194.53.22",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-tallinn-ipv6",
+    "ip": "2a04:6f00:4::17a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-tampa-ipv4",
+    "ip": "165.140.117.248",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-tampa-ipv6",
+    "ip": "2602:fcc0:2222:9d2e::53",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-timisoara-ipv4",
+    "ip": "45.134.48.25",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-timisoara-ipv6",
+    "ip": "2a0c:9f00:2:d928:6f0a:b4e2::",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-tirana-ipv4",
+    "ip": "185.75.243.80",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-tirana-ipv6",
+    "ip": "2a13:9403::7a6a:5306:1e35:1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-tokyo-ipv4",
+    "ip": "45.67.86.123",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-tokyo-ipv6",
+    "ip": "2606:fc40:4002:d::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-tokyo02-ipv4",
+    "ip": "103.179.45.6",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-tokyo02-ipv6",
+    "ip": "2401:4520:301e::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-toronto-ipv4",
+    "ip": "172.93.167.214",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-toronto-ipv6",
+    "ip": "2606:6080:2001:1099::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-toronto02-ipv4",
+    "ip": "103.144.177.57",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-toronto02-ipv6",
+    "ip": "2602:fed2:fa0:4a::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-tuusula-ipv4",
+    "ip": "65.21.252.201",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-tuusula-ipv6",
+    "ip": "2a01:4f9:c011:b84e::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-valdivia-ipv4",
+    "ip": "216.73.159.26",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-valdivia-ipv6",
+    "ip": "2a06:a006:d1d1::116",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-vancouver-ipv4",
+    "ip": "23.154.81.92",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-vancouver-ipv6",
+    "ip": "2602:fed2:fb0:6d::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-vienna-ipv4",
+    "ip": "83.138.55.186",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-vienna-ipv6",
+    "ip": "2a0d:f302:110:6517::1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-vientiane-ipv4",
+    "ip": "103.228.101.178",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-vientiane-ipv6",
+    "ip": "2400:81c0:dc01:85::2",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-vilnius-ipv4",
+    "ip": "162.254.86.13",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-vilnius-ipv6",
+    "ip": "2a13:9401:0:1::3d58:1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-warsaw-ipv4",
+    "ip": "195.3.221.162",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-warsaw-ipv6",
+    "ip": "2a03:cfc0:8000:26::c303:dda2",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-zurich-ipv4",
+    "ip": "94.26.35.57",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscry.pt-zurich-ipv6",
+    "ip": "2a02:29b8:8001:4::a",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscry.pt"
+  },
+  {
+    "role": "resolver",
+    "name": "dnscrypt.ca-ipv4",
+    "ip": "185.111.188.46",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.dnscrypt.ca-1-ipv4"
+  },
+  {
+    "role": "resolver",
+    "name": "dnsforfamily",
+    "ip": "78.47.64.161",
+    "port": 443,
+    "provider": "dnsforfamily.com"
+  },
+  {
+    "role": "resolver",
+    "name": "dnsforfamily",
+    "ip": "94.130.180.225",
+    "port": 443,
+    "provider": "dnsforfamily.com"
+  },
+  {
+    "role": "resolver",
+    "name": "dnsforfamily-no-safe-search",
+    "ip": "135.181.193.222",
+    "port": 443,
+    "provider": "dnsforfamily.com"
+  },
+  {
+    "role": "resolver",
+    "name": "dnsforfamily-v6",
+    "ip": "2a01:4f8:1c17:4df8::1",
+    "port": 443,
+    "provider": "dnsforfamily.com"
+  },
+  {
+    "role": "resolver",
+    "name": "doh.tiar.app",
+    "ip": "174.138.29.175",
+    "port": 1443,
+    "provider": "2.dnscrypt-cert.tiar.app"
+  },
+  {
+    "role": "resolver",
+    "name": "dorriere-fr",
+    "ip": "90.46.206.248",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.dnscrypt-recursive-to-root-udp-only.nicolas-dorriere.fr"
+  },
+  {
+    "role": "resolver",
+    "name": "ibksturm",
+    "ip": "213.196.191.96",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.ibksturm"
+  },
+  {
+    "role": "resolver",
+    "name": "ksol.io-ns2-dnscrypt-ipv4",
+    "ip": "193.201.188.48",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.ns2.ksol.io"
+  },
+  {
+    "role": "resolver",
+    "name": "ksol.io-ns2-dnscrypt-ipv6",
+    "ip": "2a01:6ee0:1::241:1",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.ns2.ksol.io"
+  },
+  {
+    "role": "resolver",
+    "name": "nwps.fi",
+    "ip": "95.216.138.141",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.nwps.fi"
+  },
+  {
+    "role": "resolver",
+    "name": "plan9dns-fl",
+    "ip": "149.28.101.119",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.pluton.plan9-dns.com"
+  },
+  {
+    "role": "resolver",
+    "name": "plan9dns-fl-ipv6",
+    "ip": "2001:19f0:9002:de4:5400:4ff:fe08:7de3",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.pluton.plan9-dns.com"
+  },
+  {
+    "role": "resolver",
+    "name": "plan9dns-mx",
+    "ip": "216.238.80.219",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.helios.plan9-dns.com"
+  },
+  {
+    "role": "resolver",
+    "name": "plan9dns-nj",
+    "ip": "207.246.87.96",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.kronos.plan9-dns.com"
+  },
+  {
+    "role": "resolver",
+    "name": "plan9dns-nj.ipv6",
+    "ip": "2001:19f0:5:3bd7:5400:4ff:fe05:da83",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.kronos.plan9-dns.com"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip4-filter-ecs-pri",
+    "ip": "149.112.112.11",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip4-filter-ecs-pri",
+    "ip": "9.9.9.11",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip4-filter-pri",
+    "ip": "149.112.112.112",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip4-filter-pri",
+    "ip": "149.112.112.9",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip4-filter-pri",
+    "ip": "9.9.9.9",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip4-nofilter-ecs-pri",
+    "ip": "149.112.112.12",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip4-nofilter-ecs-pri",
+    "ip": "9.9.9.12",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip4-nofilter-pri",
+    "ip": "149.112.112.10",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip4-nofilter-pri",
+    "ip": "9.9.9.10",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip6-filter-ecs-pri",
+    "ip": "2620:fe::11",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip6-filter-ecs-pri",
+    "ip": "2620:fe::fe:11",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip6-filter-pri",
+    "ip": "2620:fe::9",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip6-filter-pri",
+    "ip": "2620:fe::fe",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip6-filter-pri",
+    "ip": "2620:fe::fe:9",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip6-nofilter-ecs-pri",
+    "ip": "2620:fe::12",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip6-nofilter-ecs-pri",
+    "ip": "2620:fe::fe:12",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip6-nofilter-pri",
+    "ip": "2620:fe::10",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "quad9-dnscrypt-ip6-nofilter-pri",
+    "ip": "2620:fe::fe:10",
+    "port": 8443,
+    "provider": "2.dnscrypt-cert.quad9.net"
+  },
+  {
+    "role": "resolver",
+    "name": "saldns01-conoha-ipv4",
+    "ip": "163.44.124.204",
+    "port": 50443,
+    "provider": "2.dnscrypt-cert.saldns01.typeq.org"
+  },
+  {
+    "role": "resolver",
+    "name": "saldns02-conoha-ipv4",
+    "ip": "160.251.214.172",
+    "port": 50443,
+    "provider": "2.dnscrypt-cert.saldns02.typeq.org"
+  },
+  {
+    "role": "resolver",
+    "name": "saldns03-conoha-ipv4",
+    "ip": "160.251.168.25",
+    "port": 50443,
+    "provider": "2.dnscrypt-cert.saldns03.typeq.org"
+  },
+  {
+    "role": "resolver",
+    "name": "scaleway-ams",
+    "ip": "51.15.122.250",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.scaleway-ams"
+  },
+  {
+    "role": "resolver",
+    "name": "scaleway-ams-ipv6",
+    "ip": "2001:bc8:1640:1ce2:dc00:ff:fe28:5b17",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.scaleway-ams"
+  },
+  {
+    "role": "resolver",
+    "name": "scaleway-fr",
+    "ip": "212.47.228.136",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.fr.dnscrypt.org"
+  },
+  {
+    "role": "resolver",
+    "name": "scaleway-fr-ipv6",
+    "ip": "2001:bc8:710:5818:dc00:ff:fe5b:3f63",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.fr.dnscrypt.org"
+  },
+  {
+    "role": "resolver",
+    "name": "sfw.scaleway-fr",
+    "ip": "163.172.180.125",
+    "port": 443,
+    "provider": "2.dnscrypt-cert.sfw.scaleway-fr"
+  }
+]

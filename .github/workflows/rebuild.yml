@@ -1,0 +1,55 @@
+name: Rebuild DNSCrypt blocklists
+
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'dnscrypt_lookup.py'
+      - 'tests/**'
+      - '.github/workflows/rebuild.yml'
+  pull_request:
+    paths:
+      - 'dnscrypt_lookup.py'
+      - 'tests/**'
+      - '.github/workflows/rebuild.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dnscrypt-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test
+        run: python -m unittest discover -s tests -v
+      - name: Rebuild
+        if: github.event_name != 'pull_request'
+        run: python dnscrypt_lookup.py
+      - name: Verify generated files
+        if: github.event_name != 'pull_request'
+        run: python -m unittest discover -s tests -v
+      - name: Commit changed lists
+        if: github.event_name != 'pull_request' && github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+        run: |
+          git add -- dnscrypt-*.txt dnscrypt-*.json
+          if git diff --cached --quiet; then
+            echo 'Lists unchanged.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update DNSCrypt resolver and relay lists'
+          git push

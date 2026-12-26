@@ -1,0 +1,193 @@
+5.134.118.198       # dnscry.pt-anon-madrid-ipv4, dnscry.pt-madrid-ipv4
+5.175.180.171       # dnscry.pt-anon-dusseldorf-ipv4, dnscry.pt-dusseldorf-ipv4
+8.20.247.2          # comodo-02
+8.20.247.20         # comodo-02
+8.26.56.26          # comodo-02
+9.9.9.9             # quad9-dnscrypt-ip4-filter-pri
+9.9.9.10            # quad9-dnscrypt-ip4-nofilter-pri
+9.9.9.11            # quad9-dnscrypt-ip4-filter-ecs-pri
+9.9.9.12            # quad9-dnscrypt-ip4-nofilter-ecs-pri
+23.129.180.195      # dnscry.pt-allendale-ipv4, dnscry.pt-anon-allendale-ipv4
+23.133.64.121       # dnscry.pt-anon-calgary-ipv4, dnscry.pt-calgary-ipv4
+23.137.249.26       # dnscry.pt-amsterdam03-ipv4, dnscry.pt-anon-amsterdam03-ipv4
+23.137.253.24       # dnscry.pt-allentown-ipv4, dnscry.pt-anon-allentown-ipv4
+23.150.40.121       # dnscry.pt-anon-kansascity-ipv4, dnscry.pt-kansascity-ipv4
+23.154.81.92        # dnscry.pt-anon-vancouver-ipv4, dnscry.pt-vancouver-ipv4
+23.184.48.19        # dnscry.pt-anon-libertylake-ipv4, dnscry.pt-libertylake-ipv4
+23.191.80.43        # dnscry.pt-anon-halifax-ipv4, dnscry.pt-halifax-ipv4
+23.230.253.98       # dnscry.pt-anon-dallas-ipv4, dnscry.pt-dallas-ipv4
+37.114.58.115       # dnscry.pt-anon-dusseldorf02-ipv4, dnscry.pt-dusseldorf02-ipv4
+37.120.142.115      # anon-cs-barcelona, cs-barcelona
+37.120.151.11       # anon-cs-singapore, cs-singapore
+37.120.193.219      # anon-cs-serbia, cs-serbia
+37.120.211.91       # anon-cs-poland, cs-poland
+37.120.217.75       # anon-cs-berlin, cs-berlin
+37.120.234.251      # anon-cs-sydney, cs-sydney
+37.120.236.11       # anon-cs-belgium, cs-belgium
+37.228.129.160      # dnscry.pt-anon-helsinki-ipv4, dnscry.pt-helsinki-ipv4
+45.41.204.204       # dnscry.pt-anon-chicago-ipv4, dnscry.pt-chicago-ipv4
+45.67.84.132        # dnscry.pt-anon-london-ipv4, dnscry.pt-london-ipv4
+45.67.85.219        # dnscry.pt-anon-redditch-ipv4, dnscry.pt-redditch-ipv4
+45.67.86.123        # dnscry.pt-anon-tokyo-ipv4, dnscry.pt-tokyo-ipv4
+45.82.120.61        # dnscry.pt-frankfurt-ipv4
+45.86.162.110       # dnscry.pt-amsterdam02-ipv4, dnscry.pt-anon-amsterdam02-ipv4
+45.123.188.129      # dnscry.pt-anon-hongkong03-ipv4, dnscry.pt-hongkong03-ipv4
+45.134.48.25        # dnscry.pt-anon-timisoara-ipv4, dnscry.pt-timisoara-ipv4
+45.140.164.127      # dnscry.pt-anon-marseille-ipv4, dnscry.pt-marseille-ipv4
+45.147.51.123       # dnscry.pt-anon-frankfurt02-ipv4, dnscry.pt-frankfurt02-ipv4
+45.147.98.223       # dct-fr
+45.155.37.165       # dnscry.pt-anon-coventry-ipv4, dnscry.pt-coventry-ipv4
+45.249.91.150       # dnscry.pt-anon-johor-ipv4, dnscry.pt-johor-ipv4
+51.15.122.250       # anon-scaleway-ams, scaleway-ams
+52.65.235.129       # deffer-dns.au
+62.83.97.198        # anon-tidepeers
+64.120.5.251        # anon-cs-sea, cs-sea
+65.21.252.201       # dnscry.pt-anon-tuusula-ipv4, dnscry.pt-tuusula-ipv4
+66.187.4.39         # dnscry.pt-anon-lasvegas-ipv4, dnscry.pt-lasvegas-ipv4
+66.187.7.140        # dnscry.pt-anon-detroit-ipv4, dnscry.pt-detroit-ipv4
+75.119.144.0        # anon-cryptids-relay
+77.247.127.107      # dnscry.pt-anon-ashburn-ipv4, dnscry.pt-ashburn-ipv4
+78.47.64.161        # dnsforfamily
+78.129.248.67       # anon-cs-london, cs-london
+79.110.53.51        # anon-cs-nv, cs-nv
+79.124.7.43         # dnscry.pt-anon-sofia-ipv4, dnscry.pt-sofia-ipv4
+82.22.20.34         # dnscry.pt-anon-newcastle-ipv4, dnscry.pt-newcastle-ipv4
+82.165.61.52        # dct-de2
+83.138.55.186       # dnscry.pt-vienna-ipv4
+83.143.242.43       # anon-cs-finland, cs-finland
+86.106.74.219       # anon-cs-hungary, cs-hungary
+89.106.78.106       # dnscry.pt-anon-bremen-ipv4, dnscry.pt-bremen-ipv4
+89.117.2.17         # dnscry.pt-anon-paris-ipv4, dnscry.pt-paris-ipv4
+89.163.221.181      # anon-cs-dus, cs-dus
+90.46.206.248       # dorriere-fr
+91.108.80.159       # dnscry.pt-anon-molln-ipv4, dnscry.pt-molln-ipv4
+91.205.230.224      # anon-cs-pt, cs-pt
+91.209.16.98        # dnscry.pt-anon-lisbon02-ipv4, dnscry.pt-lisbon02-ipv4
+91.219.215.227      # anon-cs-norway, cs-norway
+93.95.115.21        # dnscry.pt-anon-eygelshoven-ipv4, dnscry.pt-eygelshoven-ipv4
+93.183.106.222      # dnscry.pt-anon-moscow-ipv4, dnscry.pt-moscow-ipv4
+94.26.35.57         # dnscry.pt-anon-zurich-ipv4, dnscry.pt-zurich-ipv4
+94.130.180.225      # dnsforfamily
+94.140.14.14        # adguard-dns
+94.140.14.15        # adguard-dns-family
+94.140.14.140       # adguard-dns-unfiltered
+94.140.14.141       # adguard-dns-unfiltered
+94.140.15.15        # adguard-dns
+94.140.15.16        # adguard-dns-family
+94.198.41.235       # anon-cs-austria, cs-austria
+95.131.202.105      # dnscry.pt-anon-bratislava-ipv4, dnscry.pt-bratislava-ipv4
+95.143.196.16       # dnscry.pt-anon-hudiksvall-ipv4, dnscry.pt-hudiksvall-ipv4
+95.216.138.141      # nwps.fi
+96.9.228.27         # dnscry.pt-anon-hongkong-ipv4, dnscry.pt-hongkong-ipv4
+102.216.79.237      # dnscry.pt-anon-capetown-ipv4, dnscry.pt-capetown-ipv4
+103.99.133.110      # dnscry.pt-anon-islamabad-ipv4
+103.108.228.15      # dnscry.pt-anon-melbourne-ipv4, dnscry.pt-melbourne-ipv4
+103.114.162.65      # dnscry.pt-anon-saltlakecity-ipv4, dnscry.pt-saltlakecity-ipv4
+103.124.106.233     # dnscry.pt-anon-portland-ipv4, dnscry.pt-portland-ipv4
+103.131.189.191     # dnscry.pt-anon-taipeh-ipv4, dnscry.pt-taipeh-ipv4
+103.144.177.57      # dnscry.pt-anon-toronto02-ipv4, dnscry.pt-toronto02-ipv4
+103.174.51.71       # dnscry.pt-anon-dhaka-ipv4, dnscry.pt-dhaka-ipv4
+103.179.44.73       # dnscry.pt-anon-singapore02-ipv4, dnscry.pt-singapore02-ipv4
+103.179.45.6        # dnscry.pt-anon-tokyo02-ipv4, dnscry.pt-tokyo02-ipv4
+103.199.16.93       # dnscry.pt-anon-hanoi-ipv4, dnscry.pt-hanoi-ipv4
+103.228.101.178     # dnscry.pt-anon-vientiane-ipv4, dnscry.pt-vientiane-ipv4
+104.156.154.11      # dnscry.pt-anon-losangeles-ipv4, dnscry.pt-losangeles-ipv4
+104.200.67.194      # dnscry.pt-anon-losangeles02-ipv4, dnscry.pt-losangeles02-ipv4
+104.225.129.106     # dnscry.pt-anon-jacksonville-ipv4, dnscry.pt-jacksonville-ipv4
+104.234.231.239     # dnscry.pt-anon-ottoville-ipv4, dnscry.pt-ottoville-ipv4
+107.182.173.83      # dnscry.pt-anon-ogden-ipv4, dnscry.pt-ogden-ipv4
+118.91.184.89       # dnscry.pt-anon-dusseldorf03-ipv4, dnscry.pt-dusseldorf03-ipv4
+128.127.104.108     # anon-cs-swe, cs-swe
+130.195.212.211     # anon-cs-ga, cs-ga
+135.181.193.222     # dnsforfamily-no-safe-search
+137.74.223.234      # anon-kama
+143.20.12.32        # dnscry.pt-anon-lisbon-ipv4, dnscry.pt-lisbon-ipv4
+146.70.31.43        # anon-cs-tokyo, cs-tokyo
+146.70.66.227       # anon-cs-ro, cs-ro
+146.70.82.3         # anon-cs-de, cs-de
+146.70.154.67       # anon-cs-nyc, cs-nyc
+146.70.240.203      # anon-cs-fl, cs-fl
+146.112.41.4        # cisco-sandbox
+147.189.136.183     # dnscry.pt-anon-montreal-ipv4, dnscry.pt-montreal-ipv4
+149.28.101.119      # plan9dns-fl
+149.112.112.9       # quad9-dnscrypt-ip4-filter-pri
+149.112.112.10      # quad9-dnscrypt-ip4-nofilter-pri
+149.112.112.11      # quad9-dnscrypt-ip4-filter-ecs-pri
+149.112.112.12      # quad9-dnscrypt-ip4-nofilter-ecs-pri
+149.112.112.112     # quad9-dnscrypt-ip4-filter-pri
+151.245.106.181     # dnscry.pt-anon-seoul02-ipv4, dnscry.pt-seoul02-ipv4
+157.20.27.79        # dnscry.pt-anon-mumbai02-ipv4, dnscry.pt-mumbai02-ipv4
+157.20.105.115      # dnscry.pt-anon-singapore-ipv4, dnscry.pt-singapore-ipv4
+160.119.233.245     # dnscry.pt-anon-capetown02-ipv4, dnscry.pt-capetown02-ipv4
+160.119.234.156     # dnscry.pt-anon-johannesburg02-ipv4, dnscry.pt-johannesburg02-ipv4
+160.251.168.25      # anon-saldns03-conoha-ipv4, saldns03-conoha-ipv4
+160.251.214.172     # anon-saldns02-conoha-ipv4, saldns02-conoha-ipv4
+162.254.86.13       # dnscry.pt-anon-vilnius-ipv4, dnscry.pt-vilnius-ipv4
+163.44.124.204      # anon-saldns01-conoha-ipv4, saldns01-conoha-ipv4
+163.172.34.56       # anon-cs-fr, cs-fr
+163.172.180.125     # anon-scaleway2, sfw.scaleway-fr
+165.140.117.248     # dnscry.pt-anon-tampa-ipv4, dnscry.pt-tampa-ipv4
+167.88.48.18        # dnscry.pt-anon-fremont02-ipv4, dnscry.pt-fremont02-ipv4
+167.88.51.245       # dnscry.pt-anon-ikeja-ipv4, dnscry.pt-ikeja-ipv4
+169.128.191.202     # dnscry.pt-anon-miami-ipv4, dnscry.pt-miami-ipv4
+169.239.128.124     # dnscry.pt-anon-johannesburg-ipv4, dnscry.pt-johannesburg-ipv4
+170.249.237.154     # dnscry.pt-anon-atlanta-ipv4, dnscry.pt-atlanta-ipv4
+172.93.167.214      # dnscry.pt-anon-toronto-ipv4, dnscry.pt-toronto-ipv4
+173.249.205.198     # dnscry.pt-anon-phoenix-ipv4, dnscry.pt-phoenix-ipv4
+174.138.29.175      # anon-tiarap, doh.tiar.app
+176.113.74.19       # anon-cs-montreal, cs-montreal
+176.123.4.231       # anon-cs-md, cs-md
+176.123.10.105      # dnscry.pt-anon-chisinau-ipv4, dnscry.pt-chisinau-ipv4
+179.61.223.47       # anon-cs-ore, cs-ore
+185.75.243.80       # dnscry.pt-anon-tirana-ipv4, dnscry.pt-tirana-ipv4
+185.93.221.167      # dnscry.pt-anon-bucharest-ipv4, dnscry.pt-bucharest-ipv4
+185.99.133.112      # dnscry.pt-anon-auckland-ipv4, dnscry.pt-auckland-ipv4
+185.107.80.84       # anon-cs-nl, cs-nl
+185.111.188.46      # dnscrypt.ca-ipv4
+185.126.255.30      # dnscry.pt-anon-kyiv02-ipv4, dnscry.pt-kyiv02-ipv4
+185.165.44.164      # dnscry.pt-grandrapids-ipv4
+185.194.53.22       # dnscry.pt-anon-tallinn-ipv4, dnscry.pt-tallinn-ipv4
+185.207.125.100     # dnscry.pt-anon-oradea-ipv4, dnscry.pt-oradea-ipv4
+185.228.168.9       # cleanbrowsing-security
+185.228.168.10      # cleanbrowsing-adult
+185.228.168.168     # cleanbrowsing-family
+185.231.100.106     # dnscry.pt-anon-stockholm02-ipv4, dnscry.pt-stockholm02-ipv4
+188.244.117.114     # anon-dnswarden-swiss
+190.211.255.227     # anon-cs-ch, cs-ch
+192.121.119.19      # dnscry.pt-anon-copenhagen-ipv4, dnscry.pt-copenhagen-ipv4
+193.201.188.48      # ksol.io-ns2-dnscrypt-ipv4
+193.228.1.199       # dnscry.pt-anon-istanbul-ipv4, dnscry.pt-istanbul-ipv4
+194.26.213.15       # dnscry.pt-anon-dublin-ipv4, dnscry.pt-dublin-ipv4
+194.32.107.48       # dnscry.pt-anon-sandefjord-ipv4, dnscry.pt-sandefjord-ipv4
+194.39.205.10       # dnscry.pt-anon-munich-ipv4, dnscry.pt-munich-ipv4
+194.164.194.216     # dct-de
+195.3.221.162       # dnscry.pt-anon-warsaw-ipv4, dnscry.pt-warsaw-ipv4
+195.12.48.171       # anon-cs-manchester, cs-manchester
+195.72.60.66        # dnscry.pt-stockholm-ipv4
+195.114.14.74       # dnscry.pt-anon-sydney02-ipv4, dnscry.pt-sydney02-ipv4
+195.123.245.19      # dnscry.pt-anon-prague-ipv4, dnscry.pt-prague-ipv4
+195.206.104.203     # anon-cs-la, cs-la
+195.242.212.131     # anon-cs-il, cs-il
+196.46.50.93        # dnscry.pt-anon-ebenecity02-ipv4, dnscry.pt-ebenecity02-ipv4
+196.240.79.163      # anon-cs-vancouver, cs-vancouver
+198.7.58.227        # anon-cs-dc, cs-dc
+198.134.107.82      # dnscry.pt-anon-indianapolis-ipv4, dnscry.pt-indianapolis-ipv4
+198.140.141.46      # dnscry.pt-amsterdam-ipv4, dnscry.pt-anon-amsterdam-ipv4
+199.119.137.74      # dnscry.pt-anon-newyork-ipv4, dnscry.pt-newyork-ipv4
+202.61.236.67       # dnscry.pt-anon-nuremberg-ipv4, dnscry.pt-nuremberg-ipv4
+207.180.3.189       # dnscry.pt-saopaulo-ipv4
+207.246.87.96       # plan9dns-nj
+208.67.220.123      # cisco-familyshield
+208.67.220.220      # cisco
+209.58.147.36       # anon-cs-tx, cs-tx
+209.135.170.51      # dnscry.pt-anon-houston-ipv4, dnscry.pt-houston-ipv4
+209.182.225.103     # dnscry.pt-anon-seattle-ipv4, dnscry.pt-seattle-ipv4
+212.47.228.136      # anon-scaleway, scaleway-fr
+213.196.191.96      # ibksturm
+216.73.159.26       # dnscry.pt-anon-valdivia-ipv4, dnscry.pt-valdivia-ipv4
+216.120.201.105     # dnscry.pt-anon-denver-ipv4, dnscry.pt-denver-ipv4
+216.238.80.219      # plan9dns-mx
+216.245.140.20      # dnscry.pt-anon-manchester-ipv4, dnscry.pt-manchester-ipv4
+216.250.97.148      # dnscry.pt-anon-hongkong02-ipv4, dnscry.pt-hongkong02-ipv4
+217.138.219.219     # anon-cs-milan, cs-milan
+217.138.220.243     # anon-cs-czech, cs-czech

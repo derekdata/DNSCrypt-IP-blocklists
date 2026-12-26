@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "role": "resolver",
+      "source": "https://raw.githubusercontent.com/DNSCrypt/dnscrypt-resolvers/master/v3/public-resolvers.md",
+      "sha256": "4ff3b79526558c4f38e76d1eda8d996fb892cad9c505433e254bf41d5fce8e2c"
+    },
+    {
+      "role": "relay",
+      "source": "https://raw.githubusercontent.com/DNSCrypt/dnscrypt-resolvers/master/v3/relays.md",
+      "sha256": "a11e635f7593cd04488c9d47dfd80b577aee94a2cf93b2659a25582d2bb4ed1a"
+    }
+  ],
+  "availability_checked": false,
+  "signature_verified": false,
+  "counts": {
+    "resolver_endpoints": 357,
+    "relay_endpoints": 281,
+    "ipv4": 193,
+    "ipv6": 172
+  }
+}

@@ -1,0 +1,172 @@
+2001:19f0:5:3bd7:5400:4ff:fe05:da83     # plan9dns-nj.ipv6
+2001:19f0:9002:de4:5400:4ff:fe08:7de3   # plan9dns-fl-ipv6
+2001:470:1f23:139::b:b                  # dnscry.pt-anon-ebenecity02-ipv6, dnscry.pt-ebenecity02-ipv6
+2001:4ba0:ffed:76::53                   # anon-cs-dus6, cs-dus6
+2001:678:6d4:5023::53                   # cs-md6
+2001:678:6d4:5080::3dea:109             # dnscry.pt-anon-chisinau-ipv6, dnscry.pt-chisinau-ipv6
+2001:67c:bec:b:43a:1aff:feb1:eb5d       # dnscry.pt-anon-copenhagen-ipv6, dnscry.pt-copenhagen-ipv6
+2001:ac8:24:a1::53                      # anon-cs-milan6, cs-milan6
+2001:ac8:26:61::53                      # anon-cs-hungary6, cs-hungary6
+2001:ac8:27:103::53                     # anon-cs-belgium6, cs-belgium6
+2001:ac8:29:a1::53                      # anon-cs-austria6, cs-austria6
+2001:ac8:33:77::53                      # anon-cs-czech6, cs-czech6
+2001:ac8:35:17::53                      # cs-barcelona6
+2001:ac8:36:61::53                      # anon-cs-berlin6, cs-berlin6
+2001:ac8:38:94::53                      # anon-cs-norway6, cs-norway6
+2001:ac8:40:df::53                      # anon-cs-tokyo6, cs-tokyo6
+2001:ac8:7d:47::53                      # anon-cs-serbia6, cs-serbia6
+2001:ac8:84:4d::53                      # cs-sydney6
+2001:ac8:8b:61::53                      # anon-cs-manchester6, cs-manchester6
+2001:bc8:1640:1ce2:dc00:ff:fe28:5b17    # anon-scaleway-ams-ipv6, scaleway-ams-ipv6
+2001:bc8:32d7:200c::53                  # cs-fr6
+2001:bc8:710:5818:dc00:ff:fe5b:3f63     # scaleway-fr-ipv6
+2001:df1:801:a022::c4:a                 # dnscry.pt-anon-hongkong-ipv6, dnscry.pt-hongkong-ipv6
+2001:df1:8f40:51::a                     # dnscry.pt-anon-dhaka-ipv6, dnscry.pt-dhaka-ipv6
+2001:df2:d40:29::2                      # dnscry.pt-anon-islamabad-ipv6
+2001:df4:1840:9f::a                     # dnscry.pt-anon-johor-ipv6, dnscry.pt-johor-ipv6
+2400:81c0:dc01:85::2                    # dnscry.pt-anon-vientiane-ipv6, dnscry.pt-vientiane-ipv6
+2400:d760:0:343::1                      # dnscry.pt-hochiminhcity-ipv6
+2401:4520:1122::a                       # dnscry.pt-anon-singapore02-ipv6, dnscry.pt-singapore02-ipv6
+2401:4520:301e::a                       # dnscry.pt-anon-tokyo02-ipv6, dnscry.pt-tokyo02-ipv6
+2401:8360:a2:4::a                       # dnscry.pt-anon-london-ipv6, dnscry.pt-london-ipv6
+2401:8360:a3:e::a                       # dnscry.pt-anon-redditch-ipv6, dnscry.pt-redditch-ipv6
+2402:7340:5000:6200::a                  # dnscry.pt-anon-sydney02-ipv6, dnscry.pt-sydney02-ipv6
+2402:7340:8000::5                       # dnscry.pt-anon-melbourne-ipv6, dnscry.pt-melbourne-ipv6
+2402:d0c0:16:a1e6:0:b893:bf7:dd         # dnscry.pt-anon-portland-ipv6, dnscry.pt-portland-ipv6
+2402:d0c0:18:c8ff:0:b893:bf7:dd         # dnscry.pt-anon-saltlakecity-ipv6, dnscry.pt-saltlakecity-ipv6
+2402:d0c0:22:6cd0:4:4:4:5b81            # dnscry.pt-anon-paris-ipv6, dnscry.pt-paris-ipv6
+2403:cfc0:1004::b5b:47ff                # dnscry.pt-anon-taipeh-ipv6, dnscry.pt-taipeh-ipv6
+2404:fbc0:0:11c8::a324                  # dnscry.pt-anon-hanoi-ipv6, dnscry.pt-hanoi-ipv6
+2406:4300:bae:6b08::1                   # dnscry.pt-anon-hongkong03-ipv6, dnscry.pt-hongkong03-ipv6
+2406:ef80:1:2173::b5f                   # dnscry.pt-anon-hongkong02-ipv6, dnscry.pt-hongkong02-ipv6
+2406:ef80:5:48a9::1                     # dnscry.pt-anon-seoul02-ipv6, dnscry.pt-seoul02-ipv6
+2600:4c00:80:8::a                       # dnscry.pt-anon-atlanta-ipv6, dnscry.pt-atlanta-ipv6
+2602:2b7:d01:c295::b:18                 # dnscry.pt-anon-kansascity-ipv6, dnscry.pt-kansascity-ipv6
+2602:f7a3:0:5200::a                     # dnscry.pt-allendale-ipv6, dnscry.pt-anon-allendale-ipv6
+2602:f7f8:2:c::a                        # dnscry.pt-anon-newyork-ipv6, dnscry.pt-newyork-ipv6
+2602:f7f8:7:d::a                        # dnscry.pt-anon-losangeles-ipv6, dnscry.pt-losangeles-ipv6
+2602:f7f8:b:401::a                      # dnscry.pt-anon-miami-ipv6, dnscry.pt-miami-ipv6
+2602:f953:6:25::a                       # dnscry.pt-anon-ottoville-ipv6, dnscry.pt-ottoville-ipv6
+2602:f964:1:24::a                       # dnscry.pt-grandrapids-ipv6
+2602:f9f3:0:2::193                      # dnscry.pt-anon-houston-ipv6, dnscry.pt-houston-ipv6
+2602:fa08:5::75                         # dnscry.pt-anon-mumbai02-ipv6, dnscry.pt-mumbai02-ipv6
+2602:fb94:1:39::a                       # dnscry.pt-anon-dallas-ipv6, dnscry.pt-dallas-ipv6
+2602:fc1c:fa0:29::1                     # dnscry.pt-anon-halifax-ipv6, dnscry.pt-halifax-ipv6
+2602:fc24:12:9873::ab1                  # dnscry.pt-amsterdam03-ipv6, dnscry.pt-anon-amsterdam03-ipv6
+2602:fc24:19:74b0:5285::12              # dnscry.pt-allentown-ipv6, dnscry.pt-anon-allentown-ipv6
+2602:fc24:20:48::a                      # dnscry.pt-anon-libertylake-ipv6, dnscry.pt-libertylake-ipv6
+2602:fcc0:2222:9d2e::53                 # dnscry.pt-anon-tampa-ipv6, dnscry.pt-tampa-ipv6
+2602:fea7:e0c:e:bff:6:70:194c           # dnscry.pt-anon-chicago-ipv6, dnscry.pt-chicago-ipv6
+2602:fed2:7198:7af1::1                  # dnscry.pt-anon-fremont02-ipv6, dnscry.pt-fremont02-ipv6
+2602:fed2:fa0:4a::1                     # dnscry.pt-anon-toronto02-ipv6, dnscry.pt-toronto02-ipv6
+2602:fed2:fb0:6d::1                     # dnscry.pt-anon-vancouver-ipv6, dnscry.pt-vancouver-ipv6
+2602:fed2:fe0:283::1                    # dnscry.pt-anon-calgary-ipv6, dnscry.pt-calgary-ipv6
+2602:ff75:7:b79::b4b4                   # dnscry.pt-anon-losangeles02-ipv6, dnscry.pt-losangeles02-ipv6
+2604:9a00:2010:a0bb:6::53               # anon-cs-dc6, cs-dc6
+2605:6c80:5:d::53                       # anon-cs-ore6, cs-ore6
+2605:fa80:1:17::a                       # dnscry.pt-anon-indianapolis-ipv6, dnscry.pt-indianapolis-ipv6
+2606:6080:2001:1099::a                  # dnscry.pt-anon-toronto-ipv6, dnscry.pt-toronto-ipv6
+2606:65c0:10:20e:1621:d963:131c:bd4c    # dnscry.pt-anon-lasvegas-ipv6, dnscry.pt-lasvegas-ipv6
+2606:65c0:40:4:5f3:54c4:8d10:9b98       # dnscry.pt-anon-detroit-ipv6, dnscry.pt-detroit-ipv6
+2606:6680:45:1::f78c:9b0                # dnscry.pt-anon-montreal-ipv6, dnscry.pt-montreal-ipv6
+2606:9880:2100:a006:3::53               # anon-cs-tx6, cs-tx6
+2606:fc40:4002:d::a                     # dnscry.pt-anon-tokyo-ipv6, dnscry.pt-tokyo-ipv6
+2606:fc40:4003:f::a                     # dnscry.pt-anon-singapore-ipv6, dnscry.pt-singapore-ipv6
+2607:9000:700:1030::a                   # dnscry.pt-anon-phoenix-ipv6, dnscry.pt-phoenix-ipv6
+2607:a680:4:f003::ec32                  # dnscry.pt-anon-jacksonville-ipv6, dnscry.pt-jacksonville-ipv6
+2607:a680:6:f016::3a25                  # dnscry.pt-anon-denver-ipv6, dnscry.pt-denver-ipv6
+2607:a680:9:f005::86e7                  # dnscry.pt-anon-seattle-ipv6, dnscry.pt-seattle-ipv6
+2607:f2d8:401b:1045::a                  # dnscry.pt-anon-ogden-ipv6, dnscry.pt-ogden-ipv6
+2607:f5b2:1:a00b:b::53                  # anon-cs-sea6, cs-sea6
+2620:0:ccc::2                           # cisco-ipv6
+2620:119:35::35                         # cisco-familyshield-ipv6
+2620:fe::10                             # quad9-dnscrypt-ip6-nofilter-pri
+2620:fe::11                             # quad9-dnscrypt-ip6-filter-ecs-pri
+2620:fe::12                             # quad9-dnscrypt-ip6-nofilter-ecs-pri
+2620:fe::9                              # quad9-dnscrypt-ip6-filter-pri
+2620:fe::fe                             # quad9-dnscrypt-ip6-filter-pri
+2620:fe::fe:10                          # quad9-dnscrypt-ip6-nofilter-pri
+2620:fe::fe:11                          # quad9-dnscrypt-ip6-filter-ecs-pri
+2620:fe::fe:12                          # quad9-dnscrypt-ip6-nofilter-ecs-pri
+2620:fe::fe:9                           # quad9-dnscrypt-ip6-filter-pri
+2a00:1768:6001:8::53                    # anon-cs-nl6, cs-nl6
+2a00:7142:1:1::53                       # cs-swe6
+2a01:4f8:1c17:4df8::1                   # dnsforfamily-v6
+2a01:4f9:c011:b84e::1                   # dnscry.pt-anon-tuusula-ipv6, dnscry.pt-tuusula-ipv6
+2a01:6ee0:1::241:1                      # ksol.io-ns2-dnscrypt-ipv6
+2a01:8740:1:863::3b8c                   # dnscry.pt-anon-sofia-ipv6, dnscry.pt-sofia-ipv6
+2a01:e281:ac01:fd0d::1                  # dnscry.pt-anon-ikeja-ipv6, dnscry.pt-ikeja-ipv6
+2a02:29b8:8001:4::a                     # dnscry.pt-anon-zurich-ipv6, dnscry.pt-zurich-ipv6
+2a02:29b8:dc01:2220::53                 # cs-ch6
+2a02:5740:24:45::53                     # anon-cs-vancouver6, cs-vancouver6
+2a02:c207:3018:9101::1                  # anon-cryptids-relay-ipv6
+2a03:4000:15:1631:18c2:6eff:fe0b:432c   # anon-tidepeers-ipv6
+2a03:4000:5c:51:24b9:51ff:fe80:f3a7     # dnscry.pt-anon-nuremberg-ipv6, dnscry.pt-nuremberg-ipv6
+2a03:5840:123:8::a                      # dnscry.pt-anon-newcastle-ipv6, dnscry.pt-newcastle-ipv6
+2a03:94e0:271f::5b1                     # dnscry.pt-anon-sandefjord-ipv6, dnscry.pt-sandefjord-ipv6
+2a03:94e3:222b::1032                    # dnscry.pt-amsterdam-ipv6, dnscry.pt-anon-amsterdam-ipv6
+2a03:c7c0:52:2641:180::13               # dnscry.pt-anon-madrid-ipv6, dnscry.pt-madrid-ipv6
+2a03:cfc0:8000:26::c303:dda2            # dnscry.pt-anon-warsaw-ipv6, dnscry.pt-warsaw-ipv6
+2a03:d780:0:196::3e84:56af              # dnscry.pt-anon-hudiksvall-ipv6, dnscry.pt-hudiksvall-ipv6
+2a03:e340:3:3::1                        # dnscry.pt-anon-moscow-ipv6, dnscry.pt-moscow-ipv6
+2a04:6f00:4::17a                        # dnscry.pt-anon-tallinn-ipv6, dnscry.pt-tallinn-ipv6
+2a05:5502::5906:97f8:2d0e:1             # dnscry.pt-anon-bratislava-ipv6, dnscry.pt-bratislava-ipv6
+2a05:901:6:1048::                       # dnscry.pt-anon-molln-ipv6, dnscry.pt-molln-ipv6
+2a05:9403::999                          # dnscry.pt-anon-prague-ipv6, dnscry.pt-prague-ipv6
+2a06:1280:bee1:2::ee12:208              # dnscry.pt-anon-auckland-ipv6, dnscry.pt-auckland-ipv6
+2a06:1700:1:3a::cba                     # dnscry.pt-anon-helsinki-ipv6, dnscry.pt-helsinki-ipv6
+2a06:3040::ec4:53                       # cs-pt6
+2a06:a006:d1d1::116                     # dnscry.pt-anon-valdivia-ipv6, dnscry.pt-valdivia-ipv6
+2a06:de00:401:227::2                    # dnscry.pt-anon-dusseldorf02-ipv6, dnscry.pt-dusseldorf02-ipv6
+2a06:de04:10:1212::                     # dnscry.pt-anon-bremen-ipv6, dnscry.pt-bremen-ipv6
+2a06:e881:7000::b853:495                # dnscry.pt-anon-marseille-ipv6, dnscry.pt-marseille-ipv6
+2a07:d884:100::344                      # dnscry.pt-anon-frankfurt02-ipv6, dnscry.pt-frankfurt02-ipv6
+2a07:e043:1:5d::1                       # dnscry.pt-stockholm-ipv6
+2a07:efc0:1001:a5ce::b4b4               # dnscry.pt-amsterdam02-ipv6, dnscry.pt-anon-amsterdam02-ipv6
+2a09:cd46:f:429e::5                     # dnscry.pt-anon-dublin-ipv6, dnscry.pt-dublin-ipv6
+2a0a:8dc0:6058::a                       # dnscry.pt-anon-manchester-ipv6, dnscry.pt-manchester-ipv6
+2a0a:8dc0:a067::a                       # dnscry.pt-anon-ashburn-ipv6, dnscry.pt-ashburn-ipv6
+2a0c:5700:3133:650:96d5:99ff:fe8b:74f4  # dnscry.pt-anon-stockholm02-ipv6, dnscry.pt-stockholm02-ipv6
+2a0c:8fc0:1749:66:18::16                # dnscry.pt-anon-munich-ipv6, dnscry.pt-munich-ipv6
+2a0c:9a40:8f40:0:207:180:3:189          # dnscry.pt-anon-saopaulo-ipv6, dnscry.pt-saopaulo-ipv6
+2a0c:9f00:2:d928:6f0a:b4e2::            # dnscry.pt-anon-timisoara-ipv6, dnscry.pt-timisoara-ipv6
+2a0d:2a00:1::                           # cleanbrowsing-family-ipv6
+2a0d:2a00:1::1                          # cleanbrowsing-adult-ipv6
+2a0d:2a00:1::2                          # cleanbrowsing-security-ipv6
+2a0d:2a00:2::                           # cleanbrowsing-family-ipv6
+2a0d:2a00:2::1                          # cleanbrowsing-adult-ipv6
+2a0d:2a00:2::2                          # cleanbrowsing-security-ipv6
+2a0d:5600:13:71::53                     # anon-cs-poland6, cs-poland6
+2a0d:5600:142:11::53                    # anon-cs-finland6, cs-finland6
+2a0d:5600:144:1::53                     # anon-cs-il6, cs-il6
+2a0d:5600:145:5::53                     # anon-cs-ga6, cs-ga6
+2a0d:5600:19:5::53                      # anon-cs-montreal6, cs-montreal6
+2a0d:5600:1d:9::53                      # anon-cs-de6, cs-de6
+2a0d:5600:1f:7::53                      # anon-cs-singapore6, cs-singapore6
+2a0d:5600:24:54::53                     # anon-cs-nyc6, cs-nyc6
+2a0d:5600:3:19::53                      # anon-cs-nv6, cs-nv6
+2a0d:5600:4f:5::53                      # anon-cs-la6, cs-la6
+2a0d:5600:6:123::53                     # anon-cs-fl6, cs-fl6
+2a0d:8144:0:f6:2915:af:0:18             # dnscry.pt-anon-oradea-ipv6, dnscry.pt-oradea-ipv6
+2a0d:9ec2:0:f03d::c49e                  # dnscry.pt-anon-bucharest-ipv6, dnscry.pt-bucharest-ipv6
+2a0d:d8c0:0:f043::6927                  # dnscry.pt-anon-coventry-ipv6, dnscry.pt-coventry-ipv6
+2a0d:d900:110::                         # dnscry.pt-anon-dusseldorf03-ipv6, dnscry.pt-dusseldorf03-ipv6
+2a0d:f302:110:6517::1                   # dnscry.pt-vienna-ipv6
+2a0e:6a80:3:669::                       # dnscry.pt-frankfurt-ipv6
+2a0f:6284:4300:101::12a5                # dnscry.pt-anon-dusseldorf-ipv6, dnscry.pt-dusseldorf-ipv6
+2a0f:c442:8000::32                      # dnscry.pt-anon-lisbon-ipv6, dnscry.pt-lisbon-ipv6
+2a0f:c444::98                           # dnscry.pt-anon-lisbon02-ipv6, dnscry.pt-lisbon02-ipv6
+2a10:50c0::1:ff                         # adguard-dns-unfiltered-ipv6
+2a10:50c0::2:ff                         # adguard-dns-unfiltered-ipv6
+2a10:50c0::ad1:ff                       # adguard-dns-ipv6
+2a10:50c0::ad2:ff                       # adguard-dns-ipv6
+2a10:50c0::bad1:ff                      # adguard-dns-family-ipv6
+2a10:50c0::bad2:ff                      # adguard-dns-family-ipv6
+2a10:ca80::a                            # dnscry.pt-anon-eygelshoven-ipv6, dnscry.pt-eygelshoven-ipv6
+2a12:e342:300::daca:63ea                # dnscry.pt-anon-istanbul-ipv6, dnscry.pt-istanbul-ipv6
+2a13:9401:0:1::3d58:1                   # dnscry.pt-anon-vilnius-ipv6, dnscry.pt-vilnius-ipv6
+2a13:9403::7a6a:5306:1e35:1             # dnscry.pt-anon-tirana-ipv6, dnscry.pt-tirana-ipv6
+2c0f:ef18:9fff:1:bff::a                 # dnscry.pt-anon-capetown-ipv6, dnscry.pt-capetown-ipv6
+2c0f:f030:1000:233::245                 # dnscry.pt-anon-capetown02-ipv6, dnscry.pt-capetown02-ipv6
+2c0f:f030:6080:1::156                   # dnscry.pt-anon-johannesburg02-ipv6, dnscry.pt-johannesburg02-ipv6
+2c0f:f530::d00:188                      # dnscry.pt-anon-johannesburg-ipv6, dnscry.pt-johannesburg-ipv6
