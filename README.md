@@ -56,6 +56,7 @@ of `doh-`; their text/JSON shapes match the DoH repository's conventions.
 | `dnscrypt-domains_abandoned.txt`, `.json` | Empty compatibility outputs; availability is not measured |
 | `dnscrypt-ipv4_confirmed.txt`, `.json`, `dnscrypt-ipv6_confirmed.txt`, `.json` | Empty compatibility subsets; no service has been actively confirmed |
 | `dnscrypt-endpoints.json` | Inventory with role, upstream name, IP, port, and provider (null for relays) |
+| `dnscrypt-ports.txt`, `dnscrypt-ports.json` | Numerically sorted unique ports across resolvers and relays, one per line / a JSON array of integers; refreshed on every rebuild |
 | `dnscrypt-sources.json` | Source URLs/paths, SHA-256 hashes, counts, and explicit availability/signature verification flags |
 
 **Domain semantics differ from DoH:** a DNSCrypt provider name is a protocol
@@ -99,6 +100,18 @@ outbound direction. IP-only blocking applies to other services sharing an IP;
 restricting ports needs deliberate policy, since DNSCrypt uses more than 443.
 Use the inventory for exact IP/port combinations rather than assuming that a
 single global port list represents every endpoint accurately.
+
+If the banIP maintainer prefers a protocol/port restriction, the current port
+union can be expressed as:
+
+```json
+"flag": "tcp udp 443 1443 4343 5353 5443 8443 50443"
+```
+
+The generated `dnscrypt-ports.txt` and `dnscrypt-ports.json` files track the
+current unique ports across both roles. A static banIP flag must be updated
+if that list changes; banIP does not automatically import it. This flag applies
+the port union to every listed IP rather than individual endpoint combinations.
 
 ## Daily GitHub Actions rebuild
 

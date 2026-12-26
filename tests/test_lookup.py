@@ -94,7 +94,7 @@ class BuildTests(unittest.TestCase):
 
     def test_exact_outputs_and_aggregation(self):
         counts, changed = self.build()
-        self.assertEqual(changed, 15)
+        self.assertEqual(changed, 17)
         self.assertEqual(counts, {"resolver_endpoints": 3, "relay_endpoints": 1,
                                   "ipv4": 1, "ipv6": 1})
         self.assertEqual((self.out / "dnscrypt-ipv4.txt").read_text(),
@@ -139,6 +139,15 @@ class BuildTests(unittest.TestCase):
         output = lookup.render(entries, [])
         self.assertEqual(output, lookup.render(list(reversed(entries)), []))
         self.assertEqual(json.loads(output["dnscrypt-ipv4.json"]), ["1.1.1.1", "8.8.8.8"])
+
+    def test_port_lists_are_numeric_unique_and_include_both_roles(self):
+        entries = [lookup.Endpoint("resolver", "a", "8.8.8.8", 50443),
+                   lookup.Endpoint("resolver", "b", "8.8.8.8", 443),
+                   lookup.Endpoint("relay", "c", "1.1.1.1", 1443),
+                   lookup.Endpoint("relay", "d", "1.1.1.1", 443)]
+        files = lookup.render(entries, [])
+        self.assertEqual(files["dnscrypt-ports.txt"], "443\n1443\n50443\n")
+        self.assertEqual(json.loads(files["dnscrypt-ports.json"]), [443, 1443, 50443])
 
     def test_source_size_limit_and_http_rejected(self):
         with patch.object(lookup, "MAX_BYTES", 10), self.assertRaises(ValueError):

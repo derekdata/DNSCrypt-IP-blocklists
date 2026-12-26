@@ -138,6 +138,9 @@ def json_text(value):
 
 def render(endpoints, sources):
     files = {}
+    ports = sorted({entry.port for entry in endpoints})
+    files["dnscrypt-ports.txt"] = "".join(f"{port}\n" for port in ports)
+    files["dnscrypt-ports.json"] = json_text(ports)
     for version in (4, 6):
         labels = defaultdict(set)
         for entry in endpoints:
