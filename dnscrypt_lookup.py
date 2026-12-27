@@ -153,9 +153,6 @@ def render(endpoints, sources):
         files[stem + ".txt"] = "".join(
             f"{ip:<{width}}# {', '.join(sorted(labels[ip]))}\n" for ip in ips)
         files[stem + ".json"] = json_text(ips)
-        # No endpoint probes: confirmed subsets are deliberately empty.
-        files[stem + "_confirmed.txt"] = ""
-        files[stem + "_confirmed.json"] = json_text([])
     providers = sorted({entry.provider for entry in endpoints if entry.provider})
     files["dnscrypt-domains_overall.txt"] = "".join(p + "\n" for p in providers)
     for suffix, values in (("", providers), ("_abandoned", [])):

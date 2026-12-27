@@ -94,7 +94,7 @@ class BuildTests(unittest.TestCase):
 
     def test_exact_outputs_and_aggregation(self):
         counts, changed = self.build()
-        self.assertEqual(changed, 17)
+        self.assertEqual(changed, 13)
         self.assertEqual(counts, {"resolver_endpoints": 3, "relay_endpoints": 1,
                                   "ipv4": 1, "ipv6": 1})
         self.assertEqual((self.out / "dnscrypt-ipv4.txt").read_text(),
@@ -105,7 +105,7 @@ class BuildTests(unittest.TestCase):
         self.assertEqual((self.out / "dnscrypt-domains_overall.txt").read_bytes(),
                          (self.out / "dnscrypt-domains.txt").read_bytes())
         self.assertEqual(json.loads((self.out / "dnscrypt-domains_abandoned.json").read_text()), [])
-        self.assertEqual((self.out / "dnscrypt-ipv4_confirmed.txt").read_bytes(), b"")
+        self.assertFalse(list(self.out.glob("*_confirmed.*")))
         inventory = json.loads((self.out / "dnscrypt-endpoints.json").read_text())
         self.assertEqual({e["port"] for e in inventory}, {443, 5443, 8443})
         self.assertIsNone(next(e for e in inventory if e["role"] == "relay")["provider"])
