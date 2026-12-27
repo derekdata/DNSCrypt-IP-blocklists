@@ -155,9 +155,8 @@ def render(endpoints, sources):
         files[stem + ".json"] = json_text(ips)
     providers = sorted({entry.provider for entry in endpoints if entry.provider})
     files["dnscrypt-domains_overall.txt"] = "".join(p + "\n" for p in providers)
-    for suffix, values in (("", providers), ("_abandoned", [])):
-        files[f"dnscrypt-domains{suffix}.txt"] = "".join(p + "\n" for p in values)
-        files[f"dnscrypt-domains{suffix}.json"] = json_text(values)
+    files["dnscrypt-domains.txt"] = "".join(p + "\n" for p in providers)
+    files["dnscrypt-domains.json"] = json_text(providers)
     files["dnscrypt-endpoints.json"] = json_text([
         {"role": e.role, "name": e.name, "ip": e.ip, "port": e.port,
          "provider": e.provider or None} for e in sorted(endpoints)])

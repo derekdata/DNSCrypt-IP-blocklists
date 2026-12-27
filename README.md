@@ -53,7 +53,6 @@ of `doh-`; their text/JSON shapes match the DoH repository's conventions.
 | `dnscrypt-ipv4.json`, `dnscrypt-ipv6.json` | Arrays of IP strings, without comments or ports |
 | `dnscrypt-domains_overall.txt` | Sorted unique DNSCrypt provider names from resolver stamps |
 | `dnscrypt-domains.txt`, `dnscrypt-domains.json` | The same provider names, as lines / a JSON array |
-| `dnscrypt-domains_abandoned.txt`, `.json` | Empty compatibility outputs; availability is not measured |
 | `dnscrypt-endpoints.json` | Inventory with role, upstream name, IP, port, and provider (null for relays) |
 | `dnscrypt-ports.txt`, `dnscrypt-ports.json` | Numerically sorted unique ports across resolvers and relays, one per line / a JSON array of integers; refreshed on every rebuild |
 | `dnscrypt-sources.json` | Source URLs/paths, SHA-256 hashes, counts, and explicit availability/signature verification flags |
@@ -64,7 +63,6 @@ resolvable A/AAAA hostname or a website, and must not be used to discover
 additional blocklist addresses. Relays have no provider/hostname field in
 their stamps; no domains are invented from their descriptions or names.
 The domain lists reflect listed providers, not tested active providers.
-Empty abandoned files mean **not measured**, not healthy/unhealthy.
 
 IPv4 is sorted numerically; canonical IPv6 is sorted lexically, following the
 reference repository. Duplicate IPs across names, ports, and roles appear only
