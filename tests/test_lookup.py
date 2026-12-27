@@ -96,19 +96,19 @@ class BuildTests(unittest.TestCase):
 
     def test_exact_outputs_and_aggregation(self):
         counts, changed = self.build()
-        self.assertEqual(changed, 11)
+        self.assertEqual(changed, 8)
         self.assertEqual(counts, {"resolver_endpoints": 3, "relay_endpoints": 1,
                                   "ipv4": 1, "ipv6": 1})
         self.assertEqual((self.out / "dnscrypt-ipv4.txt").read_text(),
                          "8.8.8.8             # alpha, beta, relay\n")
         self.assertEqual(json.loads((self.out / "dnscrypt-ipv4.json").read_text()), ["8.8.8.8"])
         self.assertEqual(json.loads((self.out / "dnscrypt-ipv6.json").read_text()), ["2606:4700:4700::1111"])
-        self.assertEqual((self.out / "dnscrypt-domains.txt").read_text(), "2.dnscrypt-cert.example.org\n")
-        self.assertEqual((self.out / "dnscrypt-domains_overall.txt").read_bytes(),
-                         (self.out / "dnscrypt-domains.txt").read_bytes())
+        self.assertFalse(list(self.out.glob("dnscrypt-domains*")))
         self.assertFalse(list(self.out.glob("*_abandoned.*")))
         self.assertFalse(list(self.out.glob("*_confirmed.*")))
         inventory = json.loads((self.out / "dnscrypt-endpoints.json").read_text())
+        self.assertEqual({e["provider"] for e in inventory if e["role"] == "resolver"},
+                         {"2.dnscrypt-cert.example.org"})
         self.assertEqual({e["port"] for e in inventory}, {443, 5443, 8443})
         self.assertIsNone(next(e for e in inventory if e["role"] == "relay")["provider"])
 
