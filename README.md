@@ -3,7 +3,7 @@
 Generate IPv4/IPv6 blocklists for public DNSCrypt resolvers **and anonymized
 DNSCrypt relays**. Python 3.10+ and its standard library are the only runtime
 and test dependencies. No pip installs, dig, jq, DNS lookups, endpoint probes,
-or subprocesses are needed. Two HTTPS requests download the v3 Markdown lists;
+or subprocesses are needed. Normally two HTTPS requests download the v3 Markdown lists;
 stamp decoding and deduplication happen in one process.
 
 Inspired by the output conventions of
@@ -76,7 +76,10 @@ Exact duplicate inventory records are removed.
   invalid ports, hostnames in place of literal IPs, and nonpublic/scoped
   addresses fail the rebuild with a nonzero exit.
 - Each download has a 30-second socket timeout and a 4 MiB size limit. HTTPS is
-  required for remote sources. There are no automatic retries or parallel probes.
+  required for remote sources. Failed downloads get two retries (three attempts
+  total per source), with a 60-second pause before each retry. Exhausted retries
+  exit nonzero, failing the Action before any output is published or committed.
+  Invalid downloaded content fails validation immediately. There are no parallel probes.
 - Both sources are downloaded and validated, and every output is staged, before
   any published file is replaced. Fetch/parse failures preserve previous lists.
 - Files are individually replaced atomically, and byte-identical files are not
@@ -120,7 +123,7 @@ default branch; they may be delayed.
 The job uses the runner's Python via setup-python, installs no packages, runs
 tests, rebuilds the lists, verifies the generated files, and commits only changed
 `dnscrypt-*.txt` / `dnscrypt-*.json` files on the default branch. Pull requests
-run tests only. The job has a five-minute limit and serializes runs per branch.
+run tests only. The job has a ten-minute limit to accommodate retries and serializes runs per branch.
 Repository settings and branch rules must allow the workflow token to push;
 otherwise the commit/push step fails visibly without bypassing branch rules.
 

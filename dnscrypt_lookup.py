@@ -7,6 +7,7 @@ import binascii
 from collections import defaultdict
 from dataclasses import dataclass
 import hashlib
+from http.client import HTTPException
 import ipaddress
 import json
 import os
@@ -14,10 +15,14 @@ from pathlib import Path
 import re
 import sys
 import tempfile
+import time
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 
 BASE = "https://raw.githubusercontent.com/DNSCrypt/dnscrypt-resolvers/master/v3/"
 MAX_BYTES = 4 * 1024 * 1024
+DOWNLOAD_ATTEMPTS = 3
+RETRY_DELAY = 60
 
 
 @dataclass(frozen=True, order=True)
@@ -118,10 +123,23 @@ def parse(text, role):
 def read_source(source):
     if source.startswith("https://"):
         request = Request(source, headers={"User-Agent": "dnscrypt-ip-blocklists/1"})
-        with urlopen(request, timeout=30) as response:
-            if not response.geturl().startswith("https://"):
-                raise ValueError("refusing non-HTTPS redirect")
-            raw = response.read(MAX_BYTES + 1)
+        for attempt in range(1, DOWNLOAD_ATTEMPTS + 1):
+            try:
+                with urlopen(request, timeout=30) as response:
+                    if not response.geturl().startswith("https://"):
+                        raise ValueError("refusing non-HTTPS redirect")
+                    raw = response.read(MAX_BYTES + 1)
+                break
+            except (OSError, HTTPException) as exc:
+                if isinstance(exc, HTTPError):
+                    exc.close()
+                if attempt == DOWNLOAD_ATTEMPTS:
+                    raise OSError(
+                        f"download failed after {DOWNLOAD_ATTEMPTS} attempts: {source}: {exc}"
+                    ) from exc
+                print(f"download attempt {attempt}/{DOWNLOAD_ATTEMPTS} failed: {source}: "
+                      f"{exc}; retrying in {RETRY_DELAY} seconds", file=sys.stderr)
+                time.sleep(RETRY_DELAY)
     else:
         if "://" in source:
             raise ValueError("only HTTPS URLs or local paths are supported")

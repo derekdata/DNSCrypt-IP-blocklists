@@ -3,7 +3,9 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
-from unittest.mock import patch
+from unittest.mock import MagicMock, call, patch
+from urllib.error import URLError, HTTPError
+from http.client import IncompleteRead
 
 import dnscrypt_lookup as lookup
 
@@ -154,6 +156,55 @@ class BuildTests(unittest.TestCase):
             lookup.read_source(str(self.r))
         with self.assertRaises(ValueError):
             lookup.read_source("http://example.org/list")
+
+
+class DownloadTests(unittest.TestCase):
+    def response(self):
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.geturl.return_value = "https://example.org/list"
+        response.read.return_value = RESOLVERS.encode()
+        return response
+
+    def test_success_does_not_sleep(self):
+        with patch.object(lookup, "urlopen", return_value=self.response()) as fetch, \
+                patch.object(lookup.time, "sleep") as sleep:
+            text, digest = lookup.read_source("https://example.org/list")
+            self.assertEqual(text, RESOLVERS)
+            self.assertEqual(len(digest), 64)
+            fetch.assert_called_once()
+            sleep.assert_not_called()
+
+    def test_recovers_on_third_attempt(self):
+        failures = [URLError("DNS failed"), HTTPError("https://example.org/list", 503, "busy", {}, None)]
+        with patch.object(lookup, "urlopen", side_effect=failures + [self.response()]) as fetch, \
+                patch.object(lookup.time, "sleep") as sleep:
+            self.assertEqual(lookup.read_source("https://example.org/list")[0], RESOLVERS)
+            self.assertEqual(fetch.call_count, 3)
+            self.assertEqual(sleep.call_args_list, [call(60), call(60)])
+
+    def test_partial_read_is_retried(self):
+        response = self.response()
+        response.read.side_effect = IncompleteRead(b"partial")
+        with patch.object(lookup, "urlopen", side_effect=[response, self.response()]) as fetch, \
+                patch.object(lookup.time, "sleep") as sleep:
+            self.assertEqual(lookup.read_source("https://example.org/list")[0], RESOLVERS)
+            self.assertEqual(fetch.call_count, 2)
+            sleep.assert_called_once_with(60)
+
+    def test_exhaustion_returns_failure_and_preserves_outputs(self):
+        with tempfile.TemporaryDirectory() as folder:
+            output = Path(folder) / "dnscrypt-ipv4.txt"
+            output.write_text("previous output\n")
+            args = ["generator", "--resolvers", "https://example.org/list", "--output-dir", folder]
+            with patch.object(lookup, "urlopen", side_effect=URLError("offline")) as fetch, \
+                    patch.object(lookup.time, "sleep") as sleep, \
+                    patch.object(lookup.sys, "argv", args):
+                self.assertEqual(lookup.main(), 1)
+                self.assertEqual(fetch.call_count, 3)
+                self.assertEqual(sleep.call_args_list, [call(60), call(60)])
+            self.assertEqual(output.read_text(), "previous output\n")
+            self.assertEqual(list(Path(folder).iterdir()), [output])
 
 
 class PublishedTests(unittest.TestCase):
